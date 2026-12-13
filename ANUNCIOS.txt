@@ -1,0 +1,25 @@
+VOICEROOM 1.3 — GUIAS E PUBLICIDADE
+
+A versão inicial contém um espaço DEMONSTRATIVO para publicidade na página guias.html. Nenhuma rede de anúncios, cobrança, coleta de cliques ou rastreamento novo está ativo. O site não gera renda automaticamente.
+
+PUBLICAR A ATUALIZAÇÃO DE TESTE
+Substitua index.html e theme.css no repositório atual; adicione guias.html, ads.js e ads-config.js. Se já possui a versão 1.2, não é necessário substituir os outros arquivos. Preserve sua configuração do Firebase, se houver. A versão completa inclui os add-ons e a ponte BDS inalterados.
+
+PATROCÍNIO DIRETO
+1. Use hospedagem cujos termos permitam seu uso comercial. GitHub Pages restringe a hospedagem de negócios e SaaS comerciais: https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
+2. Feche uma parceria real, defina preço e condições com o anunciante. Escolha publicidade adequada ao público, inclusive menores.
+3. Edite ads-config.js: preencha name (nome), description (texto), url (endereço https oficial) e altere enabled para true. Não use chaves secretas. O espaço aparecerá identificado como Publicidade · Patrocinado. O pagamento é combinado fora do site; o código não processa cobranças.
+
+GOOGLE ADSENSE (OPCIONAL; NÃO ATIVADO)
+As políticas não permitem anúncios Google em páginas cujo foco principal seja comunicação privada. Por isso, não insira o código na página index.html, nas salas, no PiP, nos controles de áudio ou em telas de login/download isoladas.
+1. Um titular de 18 anos ou mais pode solicitar conta em https://adsense.google.com/. Se for menor, o responsável deve solicitar com a própria conta e receber os pagamentos.
+2. Hospede em serviço que permita uso comercial, verifique domínio/propriedade, revise conteúdo original e políticas de privacidade, consentimento e proteção de menores antes de solicitar revisão. A aprovação não é garantida.
+3. Adicione o domínio à conta AdSense e siga o método de verificação disponibilizado. Use o ads.txt oficial na raiz do domínio, se solicitado. Não invente IDs. Não coloque credenciais de acesso no GitHub.
+4. Desative anúncios automáticos na aplicação de chamadas. Após aprovação, configure consentimento (incluindo CMP certificada pelo Google quando exigida), divulgações de privacidade e demais requisitos aplicáveis. Copie o código de unidade responsiva manual gerado pelo Google e instale apenas na área editorial de guias.html; remova o espaço demonstrativo se for substituí-lo. Não ative antes de cumprir os requisitos.
+5. Não clique nos próprios anúncios, não recompense cliques e não solicite que amigos cliquem. Receitas variam e dependem de tráfego válido e demanda de anunciantes.
+
+Referências:
+https://support.google.com/publisherpolicies/answer/48182
+https://support.google.com/adsense/answer/9724
+https://support.google.com/adsense/answer/7584263
+https://support.google.com/adsense/answer/7670013
