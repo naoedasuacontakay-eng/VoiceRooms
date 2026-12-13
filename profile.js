@@ -1,38 +1,42 @@
-/* VoiceRoom 1.7 — perfil local, sem coleta de IP ou autenticação simulada. */
+/* VoiceRoom 1.9 — global account reservation; guest profiles stay local. */
 'use strict';
 (()=>{
-  const KEY='voiceroom-local-profile-v1';
-  const field=document.getElementById('chatName')||document.getElementById('name');
-  const remember=document.getElementById('vrRemember');
-  const info=document.getElementById('vrProfileInfo');
-  const forget=document.getElementById('vrForget');
-  if(!field||!remember||!info||!forget)return;
-  const clean=s=>typeof s==='string'?s.replace(/[\u0000-\u001f\u007f]/g,'').trim().slice(0,24):'';
-  const newId=()=>Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,'0')).join('');
-  const valid=p=>p&&typeof p.id==='string'&&/^[a-f0-9]{32}$/.test(p.id)&&!!clean(p.name);
-  let profile=null,storageOK=true;
-  function read(){try{const p=JSON.parse(localStorage.getItem(KEY)||'null');storageOK=true;return valid(p)?{id:p.id,name:clean(p.name)}:null;}catch{storageOK=false;return null;}}
-  function paint(){
-    forget.hidden=!profile;
-    if(!storageOK){info.textContent='Armazenamento local indisponível. Você pode continuar como convidado.';return;}
-    if(profile&&remember.checked)info.textContent='Perfil deste navegador: '+profile.name+' · '+profile.id.slice(0,8).toUpperCase()+' (identificador local, não é uma conta).';
-    else info.textContent='Seu apelido pode ser lembrado nas chamadas e nas mensagens deste navegador. Nenhum IP é coletado por este recurso.';
-  }
-  function save(){
-    if(!remember.checked||field.readOnly)return;
-    const name=clean(field.value);if(!name)return;
-    try{const existing=read();profile={id:existing?.id||profile?.id||newId(),name};localStorage.setItem(KEY,JSON.stringify(profile));storageOK=true;}catch{storageOK=false;}
-    paint();
-  }
-  function erase(clearField){
-    try{localStorage.removeItem(KEY);storageOK=true;}catch{storageOK=false;}
-    profile=null;remember.checked=false;if(clearField&&!field.readOnly)field.value='';paint();
-  }
-  profile=read();if(profile&&!field.value)field.value=profile.name;remember.checked=!!profile;paint();
-  field.addEventListener('change',save);
-  remember.addEventListener('change',()=>remember.checked?(save(),paint()):erase(false));
-  forget.addEventListener('click',()=>erase(true));
-  for(const id of ['create','enter','mcServer','mcPrivate','chatCreate','chatJoin'])document.getElementById(id)?.addEventListener('click',save);
-  document.getElementById('chatForm')?.addEventListener('submit',save);
-  window.addEventListener('storage',e=>{if(e.key!==KEY&&e.key!==null)return;const previous=profile;profile=read();remember.checked=!!profile;if(!field.readOnly&&document.activeElement!==field&&(!field.value||field.value===previous?.name))field.value=profile?.name||'';paint();});
+ const $=id=>document.getElementById(id), KEY='voiceroom-global-profile-v2', LEGACY='voiceroom-local-profile-v1', api=window.VRAccounts;
+ const field=$('chatName')||$('name'), remember=$('vrRemember'), info=$('vrProfileInfo'), forget=$('vrForget');
+ if(!field||!remember||!info||!forget)return;
+ const clean=s=>typeof s==='string'?s.normalize('NFC').replace(/[\u0000-\u001f\u007f]/g,'').trim().slice(0,24):'';
+ const random=()=>Array.from(crypto.getRandomValues(new Uint8Array(16)),v=>v.toString(16).padStart(2,'0')).join('');
+ const normalizeCode=c=>c.trim().toUpperCase();
+ let profile=null,storageOK=true,mode='signup',busy=false,verified=false,pending=null,revision=0;
+ function read(){try{let p=JSON.parse(localStorage.getItem(KEY)||'null');storageOK=true;if(p&&clean(p.name)&&/^[a-f0-9]{32}$/.test(p.id)){if(p.code&&(!api.validCode(p.code)||!api.validName(p.name)))return null;return p;}p=JSON.parse(localStorage.getItem(LEGACY)||'null');return p&&clean(p.name)?{id:random(),name:clean(p.name)}:null;}catch{storageOK=false;return null;}}
+ async function validateSaved(){const p=profile, stamp=++revision;verified=false;paint();if(!p?.code||!api.configured())return;try{const ok=await api.login(p.name,p.code);if(stamp===revision&&profile===p){verified=ok===true;paint();}}catch{if(stamp===revision)paint();}}
+ function persist(p){profile=p;try{localStorage.setItem(KEY,JSON.stringify(p));storageOK=true;}catch{storageOK=false;}paint();}
+ function paint(){const account=verified&&!!profile?.code;forget.hidden=!profile;remember.checked=!!profile;remember.disabled=!!profile?.code;field.readOnly=account;if(account)field.value=profile.name;
+  info.textContent=!storageOK?'Armazenamento indisponível. Guarde seu código antes de sair.':account?'@'+profile.name+' · gamertag reservada online.':profile?.code?'Conta não verificada nesta sessão. Conecte-se ou entre novamente.':profile?'Perfil de convidado: '+profile.name:'Seu apelido pode ser lembrado neste navegador.';
+  window.dispatchEvent(new Event('vr-profile-change'));
+  if($('accountLabel'))$('accountLabel').textContent=account?'Meu perfil':'Criar conta';if($('accountLogin'))$('accountLogin').hidden=account;
+ }
+ window.voiceRoomAccountName=()=>verified&&profile?.code?profile.name:'';
+ window.voiceRoomChatRequest=(action,data={})=>{if(!verified||!profile?.code)return Promise.reject(Error('unauthorized'));return api.chat(profile.name,profile.code,action,data);};
+ window.voiceRoomPushRequest=(action,data={})=>{if(!verified||!profile?.code)return Promise.reject(Error("unauthorized"));return api.push(profile.name,profile.code,action,data);};
+ function save(){if(!remember.checked||field.readOnly||profile?.code)return;const name=clean(field.value);if(name)persist({id:profile?.id||random(),name});else info.textContent='Informe um apelido para lembrá-lo neste navegador.';}
+ function erase(clearField){verified=false;revision++;pending=null;try{localStorage.removeItem(KEY);localStorage.removeItem(LEGACY);storageOK=true;}catch{storageOK=false;}profile=null;remember.checked=false;field.readOnly=false;if(clearField)field.value='';paint();}
+ profile=read();if(profile&&!field.value)field.value=profile.name;validateSaved();
+ field.addEventListener('change',save);remember.addEventListener('change',()=>remember.checked?save():erase(false));forget.addEventListener('click',async()=>{if(!profile?.code||confirm('Sair do perfil neste navegador? Guarde seu código antes de sair.')){await window.vrDisablePush?.();erase(true);}});
+ for(const id of ['create','enter','mcServer','mcPrivate','chatCreate','chatJoin'])$(id)?.addEventListener('click',save);
+ $('chatForm')?.addEventListener('submit',save);
+ window.addEventListener('storage',e=>{if(e.key!==KEY&&e.key!==null)return;const previous=profile;profile=read();if(!field.value||field.value===previous?.name)field.value=profile?.name||'';paint();validateSaved();if($('vrAccessDialog')?.open)open('login');});
+ const dialog=document.createElement('dialog');dialog.id='vrAccessDialog';dialog.setAttribute('aria-labelledby','vrAccessTitle');dialog.innerHTML=`<div class="vr-access-head"><h2 id="vrAccessTitle">Seu perfil</h2><button type="button" id="vrAccessClose" class="secondary" aria-label="Fechar">✕</button></div><p class="vr-access-note">Gamertag exclusiva online. Use nome e código privado para entrar em qualquer navegador. Sem e-mail.</p><div id="vrAccessTabs" class="vr-access-actions"><button type="button" id="vrSignup" class="secondary">Criar conta</button><button type="button" id="vrLogin" class="secondary">Entrar</button></div><form id="vrAccessForm"><label>Gamertag (3 a 24 letras, números ou _) <input id="vrAccessName" autocomplete="nickname" minlength="3" maxlength="24" required placeholder="Seu apelido"></label><label id="vrCodeRow" hidden>Código de acesso<input id="vrAccessCode" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="VR2-..." maxlength="68"></label><button type="submit" id="vrAccessSubmit">Reservar gamertag e gerar código</button></form><div id="vrAccessSaved" hidden><p id="vrAccessOwner"></p><label>Código de acesso (privado)<input id="vrAccessSecret" type="password" readonly autocomplete="off" aria-label="Código de acesso privado"></label><div class="vr-access-actions"><button type="button" class="secondary" id="vrReveal">Mostrar código</button><button type="button" class="secondary" id="vrCopy">Copiar código</button><button type="button" id="vrDownload">Baixar documento .txt</button></div><p class="vr-access-note">Quem tiver seu nome e código poderá entrar nesta conta. Não envie seu código a outras pessoas. O arquivo não é criptografado. O código também fica salvo neste navegador; não use um dispositivo compartilhado.</p><button type="button" class="secondary" id="vrLogout">Sair da conta</button></div><p id="vrAccessStatus" role="status" aria-live="polite"></p>`;
+ document.body.append(dialog);
+ const say=t=>$('vrAccessStatus').textContent=t;
+ function open(next){mode=next;const logged=mode==='profile'&&verified&&!!profile?.code; if(!logged&&mode==='profile')mode='signup';$('vrAccessTitle').textContent=logged?'Meu perfil':mode==='login'?'Entrar na conta':'Criar conta';$('vrAccessTabs').hidden=logged;$('vrAccessForm').hidden=logged;$('vrAccessSaved').hidden=!logged;$('vrCodeRow').hidden=mode!=='login';$('vrAccessCode').required=mode==='login';$('vrAccessCode').value='';$('vrAccessName').value=profile?.name||clean(field.value);$('vrAccessSubmit').textContent=mode==='login'?'Entrar com código':'Reservar gamertag e gerar código';$('vrAccessSecret').type='password';$('vrReveal').textContent='Mostrar código';$('vrAccessSecret').value=logged?profile.code:'';$('vrAccessOwner').textContent=logged?'Nome da conta: '+profile.name:'';say(api.configured()?'':'Cadastro online ainda não configurado. Você pode continuar como convidado.');if(!dialog.open){if(dialog.showModal)dialog.showModal();else dialog.setAttribute('open','');}}
+ function close(){if(dialog.close)dialog.close();else dialog.removeAttribute('open');$('vrAccessSecret').value='';$('vrAccessCode').value='';}
+ $('accountOpen')?.addEventListener('click',()=>open(verified&&profile?.code?'profile':'signup'));$('accountLogin')?.addEventListener('click',()=>open(verified&&profile?.code?'profile':'login'));
+ $('vrAccessClose').onclick=close;$('vrSignup').onclick=()=>open('signup');$('vrLogin').onclick=()=>open('login');
+ $('vrAccessForm').onsubmit=async e=>{e.preventDefault();if(busy)return;const name=api.normalize($('vrAccessName').value);if(!api.validName(name)){say('Use 3 a 24 letras de A a Z, números ou _.');return;}if(!api.configured()){say('Cadastro ainda indisponível: o administrador precisa configurar o banco online.');return;}if(!globalThis.crypto?.getRandomValues){say('Abra o site em HTTPS.');return;}const action=mode;busy=true;$('vrAccessSubmit').disabled=true;try{let code;if(action==='login'){code=normalizeCode($('vrAccessCode').value);if(!api.validCode(code)||await api.login(name,code)!==true){say('Gamertag ou código incorreto.');return;}}else{if(!pending||pending.name!==name)pending={name,code:api.newCode()};code=pending.code;const result=await api.register(name,code);if(result==='taken'){pending=null;say('Gamertag já em uso. Escolha outra.');return;}if(result!=='ok')throw Error('registration');}revision++;verified=true;persist({id:random(),name,code});pending=null;open('profile');say('Conta confirmada online. Guarde seu código ou baixe o documento.');}catch{say('Banco indisponível ou configuração incompleta. Nenhuma nova conta local foi confirmada. Tente novamente com o mesmo nome.');}finally{busy=false;$('vrAccessSubmit').disabled=false;}};
+ $('vrReveal').onclick=()=>{const field=$('vrAccessSecret');field.type=field.type==='password'?'text':'password';$('vrReveal').textContent=field.type==='password'?'Mostrar código':'Ocultar código';};
+ $('vrCopy').onclick=async()=>{if(!verified||!profile?.code)return;try{await navigator.clipboard.writeText(profile.code);say('Código copiado. Mantenha-o privado.');}catch{const f=$('vrAccessSecret');f.type='text';f.focus();f.select();$('vrReveal').textContent='Ocultar código';say('Selecione e copie o código manualmente.');}};
+ $('vrDownload').onclick=()=>{if(!verified||!profile?.code)return;const text='VOICEROOM — CÓDIGO DE ACESSO\n\nNome da conta: '+profile.name+'\nCódigo de acesso: '+profile.code+'\n\nPara recuperar, abra o VoiceRoom, escolha Entrar na conta e informe os dois dados.\nGuarde este documento em local privado. Não compartilhe.\nEste código permite acessar sua gamertag registrada online. Recupera conversas online quando o chat está configurado. Não restaura fotos. Se você perder o código, não há recuperação por e-mail.\n';const blob=new Blob([text],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='VoiceRoom-codigo-de-acesso.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);say('Documento preparado para download. Guarde-o com segurança.');};
+ $('vrLogout').onclick=async()=>{if(confirm('Você guardou seu código de acesso?')){await window.vrDisablePush?.();erase(true);close();}};
+ dialog.addEventListener('close',()=>{$('vrAccessSecret').value='';$('vrAccessCode').value='';});
 })();
