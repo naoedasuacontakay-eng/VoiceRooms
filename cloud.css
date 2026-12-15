@@ -1,0 +1,16 @@
+/* VoiceRooms 3.9 — aba "Jogar na nuvem" (GeForce NOW) */
+.vr-nav #cloudTab{grid-column:1/-1;background:#27405a;border:1px solid #3f6a8f}
+.vr-nav #cloudTab[aria-pressed=true]{border-color:#8bc7f0}
+#cloudPanel[hidden]{display:none!important}
+#cloudPanel h3{font-size:15px;margin:18px 0 8px}
+#cloudPanel .cloud-facts{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 6px}
+#cloudPanel .cloud-actions{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+#cloudPanel .cloud-go,#cloudPanel .cloud-alt{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 18px;border-radius:12px;font-weight:700;text-decoration:none}
+#cloudPanel .cloud-go{background:#6668e7;color:#fff}
+#cloudPanel .cloud-alt{background:#2b344a;border:1px solid #4b5478;color:inherit}
+#cloudPanel .cloud-go:focus-visible,#cloudPanel .cloud-alt:focus-visible{outline:2px solid #aeafff;outline-offset:2px}
+#cloudPanel .cloud-steps{margin:0;padding-left:22px;color:inherit}
+#cloudPanel .cloud-steps li{margin:6px 0;line-height:1.45}
+#cloudPanel details{margin-top:14px}
+#cloudPanel summary{cursor:pointer;font-weight:700}
+body.in-call #cloudPanel,.direct-call #cloudPanel{display:none!important}

@@ -1,0 +1,9 @@
+CASTLE BREACHERS 3.8 — INIMIGO BRUTAMONTES
+
+Novidade:
+- Novo inimigo musculoso, sem espada e sem escudo, que luta apenas com os punhos.
+- O brutamontes se movimenta mais devagar que os inimigos comuns.
+- Seus golpes são mais fortes, com preparação mais demorada e intervalo maior entre ataques.
+- Um brutamontes aparece em cada setor de combate.
+
+Instalação: substitua os arquivos da versão anterior pelos arquivos deste pacote, mantendo a estrutura de pastas.

@@ -1,0 +1,18 @@
+VoiceRooms 3.9 — JOGAR NA NUVEM (GeForce NOW)
+
+Novidade:
+- Novo botão "Jogar na nuvem" na navegação da página inicial, abaixo de Chamadas, Mensagens e Minecraft.
+- O painel explica como jogar a própria biblioteca da Steam pelo celular com o GeForce NOW (plano grátis) e abre o serviço da NVIDIA em outra aba.
+- Alternativa para quem tem PC em casa: Steam Link ou Sunshine + Moonlight.
+- O jogo roda nos servidores da NVIDIA ou no PC do jogador. O VoiceRooms não roda jogos e não tem custo extra de servidor.
+- Cada pessoa usa a própria conta da Steam e a própria biblioteca.
+
+Arquivos novos: cloud.js, cloud.css
+Arquivos alterados: index.html (botão na navegação, painel #cloudPanel, link do CSS e do script)
+
+Instalação: substitua os arquivos da versão anterior pelos arquivos deste pacote, mantendo a estrutura de pastas. Não é preciso recompilar o APK se ele aponta para o mesmo GitHub Pages.
+
+Observações:
+- Os limites do plano grátis do GeForce NOW (sessões de 1 hora, fila, anúncios, até 1080p/60 fps) são definidos pela NVIDIA e podem mudar.
+- Nem todo jogo da Steam é compatível com o GeForce NOW.
+- Não foram realizados testes em aparelhos físicos nem no Safari iOS.

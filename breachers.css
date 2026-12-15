@@ -7,3 +7,19 @@
 
 /* 3.7: arco desbloqueável e controles compactos */
 #cbActions{grid-template-columns:repeat(2,minmax(43px,62px));gap:5px}#cbActions:has(#cbBow[hidden]){grid-template-columns:repeat(3,minmax(43px,62px))}#cbActions #cbBow[hidden],#cbBowLock[hidden]{display:none!important}#cbActions #cbBow{color:#f5d08b}#cbBowLock{color:#e8cd9f;font-size:11px}#cbXP{font-variant-numeric:tabular-nums}
+
+/* 3.7.1 — joystick reposicionado para ficar confortável no touch */
+#cbTouch #cbPad{
+  margin-left:clamp(24px,7vw,58px);
+  margin-bottom:clamp(10px,3vh,22px);
+}
+@media (orientation:landscape) and (max-height:530px){
+  #cbPanel.cb-wide #cbTouch #cbPad{
+    transform:translate(42px,-16px);
+    margin-left:0;
+    margin-bottom:0;
+  }
+}
+@media (orientation:portrait){
+  #cbTouch #cbPad{ transform:translateY(-8px); }
+}
