@@ -1,0 +1,9 @@
+VoiceRooms 3.7 — Castle Breachers: Expedição
+
+• Inimigos comuns podem alternar ataques corpo a corpo e flechas; arqueiros especializados preferem distância. Flechas têm trajetória, colisão e podem ser defendidas.
+• Arco dos jogadores desbloqueado no nível 10 (4.050 XP acumulados). Botão aparece após desbloqueio; teclado B. Mira assistida na direção do personagem; sem fogo amigo. Dano inicial de 11, com bônus de força; intervalo de 0,85 s.
+• Progressão: primeiro nível exige 250 XP; o custo cresce 50 XP a cada nível. 25 XP por abate, 15 por item de missão, bônus por missão/fase. Um ponto por nível.
+• As 17 fases comuns têm 3 ou 4 setores de 960 unidades (2.880 ou 3.840 no total). As passagens são liberadas ao limpar cada setor. Caminhe à direita até a saída. Câmera individual com rolagem lateral, cenário em paralaxe e indicador de progresso. Três arenas dos chefes mantêm as dimensões anteriores (960) para preservar seus padrões de ataque.
+• O jogo continua integrado à chamada; até 6 jogadores; a simulação é do anfitrião. Atualize todos os arquivos do site. Não é preciso recompilar o APK se ele aponta para o mesmo GitHub Pages.
+
+Validação local: sintaxe JavaScript; testes de XP/desbloqueio, colisão das flechas, vulnerabilidade do Maestro, bola do Gato e transição de setores nas 20 fases (com inimigos eliminados na simulação); Chromium com viewport móvel e conexão simulada: abertura, botão do arco, renderização da câmera e troca de setor. Não foram realizados testes reais de multiplayer, de Safari iOS ou de desempenho em aparelhos físicos.

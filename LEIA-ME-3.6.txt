@@ -1,0 +1,17 @@
+VoiceRooms 3.6 — Castle Breachers: equilíbrio e chefes
+
+Atualização do pacote completo 3.5. Publique os arquivos da raiz no GitHub Pages. As chamadas, temas, YouTube Together e AdSense foram mantidos. Não é necessário recompilar o APK que abre o mesmo endereço.
+
+- Cavaleiros: 60 HP (antes 100), ataque de espada inicial 7 + 1 por etapa de combo + 2 por ponto de força. Magias de 10 a 17 de dano base, +2 por ponto de magia. Regeneração por itens e cura também reduzidas.
+- Quebra-mundos: 2,8 vezes o dano normal, sem morte instantânea. Continua disponível ao derrotar o primeiro chefe e recolher a espada.
+- Joystick de toque proporcional, com controle de velocidade, diagonal, retorno ao centro e suporte a toque simultâneo nos botões. Teclado preservado.
+- Abertura de 10 segundos em três cenas narrativas, exibida em camada HTML separada da arena; combate pausado durante a intro. Outras fases mantêm introdução de quatro segundos.
+- Abissal: 1.410 HP solo (3x), com ondas gigantes, chuva de bolhas, redemoinho e varredura da cauda, além dos ataques anteriores. Canhão retira 75 HP.
+- Rei Espiga: 3.100 HP solo (5x), com rajadas de grãos, raízes, terremotos e pipocas explosivas, além dos ataques anteriores. Ambos escalam vida com o número de jogadores no início da fase.
+- Avisos visuais para novas áreas de ataque, animações procedurais e aberturas para contra-atacar.
+
+Testes: sintaxe JavaScript, HP, dano, movimento proporcional, oito padrões de ataque, colisões, coleta da espada e escala de seis jogadores. Teste local do componente no Chromium em viewport móvel: cutscene, joystick, parada e expansão. Não foram testadas chamadas reais, rede com seis celulares, Safari/iOS real ou Android WebView.
+
+- NPCs comuns: vida triplicada, dano maior, seleção de alvos, aproximação lateral, separação, ataques à distância e recuo dos inimigos de alcance.
+- Novo chefe na fase 17: Maestro da Luz, 1.800 HP solo. Corre atrás dos jogadores (148 unidades/s, 175 com vida baixa), usa sabre de perto e bombas de longe, inclusive com a barreira desligada. Retorna fisicamente ao piano para tocar, ativar lasers e disparar o canhão. A barreira causa 18 de dano e empurra o jogador para trás; o sabre causa 24 e as bombas 23.
+- Verificações adicionais: simulação de perseguição, golpes, bombas simultâneas em cooperativo, retorno ao piano e colisão com a barreira.
