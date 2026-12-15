@@ -1,0 +1,53 @@
+/* Call layout: compact controls, participant tiles, advanced options on demand. */
+body.in-call {background: #11131b;}
+body.in-call main {max-width:1000px;padding-top:12px;}
+body.in-call .hero,body.in-call .vr-nav,body.in-call .vr-chat-shortcut,body.in-call .vr-pwa-panel,body.in-call #vrGuideCard,body.in-call .help-panel,body.in-call #minecraftPanel {display:none!important;}
+body.in-call:not(.show-call-effects) #effects {display:none!important;}
+body.in-call .topbar{margin-bottom:10px;}
+body.in-call .topbar h1{font-size:20px;}
+body.in-call .topbar .brand-mark{width:32px;height:32px;border-radius:10px;}
+body.in-call #status {font-size:12px;padding:8px 12px;background:#191d28;color:#acb5c9;}
+#room {padding:clamp(12px,3vw,24px);background:#1a1d27;border-color:#303546;border-radius:24px;}
+#room .room-heading h2{font-size:clamp(20px,5vw,28px);margin:4px 0 0;letter-spacing:-.7px;}
+.call-eyebrow{font-size:10px;font-weight:800;color:#a7a9fb;letter-spacing:2px;}
+.call-code{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0 16px;}
+.call-code small{flex-basis:100%;font-size:11px;}
+#room .call-code #shownCode{font-size:18px;letter-spacing:2px;}
+#room .call-code button{font-size:11px;min-height:32px;padding:6px 10px;}
+#room #people{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(135px,100%),1fr));gap:10px;margin:12px 0;}
+#room .person{min-width:0;margin:0;padding:16px 10px;background:linear-gradient(145deg,#30344a,#252936);border:1px solid #41465a;border-radius:16px;text-align:center;min-height:132px;}
+#room .person-head{display:flex;align-items:center;flex-direction:column;gap:8px;}
+#room .room-avatar{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;overflow:hidden;background:linear-gradient(145deg,#8d80e7,#515ed0);font-weight:800;font-size:21px;border:2px solid #b7b3ff55;color:white;}
+#room .room-avatar img{width:100%;height:100%;object-fit:cover;}
+#room .person strong{display:block;font-size:12px;line-height:1.4;overflow-wrap:anywhere;}
+#room .person strong::before{display:none;}
+.member-volume{font-size:11px;text-align:left;margin-top:8px;color:#b3bbd1;}
+.member-volume summary{cursor:pointer;text-align:center;}
+#room .member-volume label span{font-size:11px;}
+.call-dock{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:12px 0;margin-top:10px;}
+#room .call-dock button{border-radius:15px;flex-direction:column;min-height:60px;padding:8px 4px;gap:6px;font-size:11px;line-height:1.2;background:#34394b;}
+#room .call-dock button::before{width:22px;height:22px;}
+#room .call-dock #leave{background:#c54354;}
+#room .call-dock #mute[aria-pressed=true]{background:#a83e50;}
+#room #watchToggle{--vr-icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='2' y='5' width='20' height='14' rx='4' fill='none' stroke='white' stroke-width='2'/%3E%3Cpath d='M10 9l6 3-6 3z' fill='white'/%3E%3C/svg%3E");}
+#room #watchToggle[aria-expanded=true]{background:#4b50a8;}
+#callMore{border-top:1px solid #3a3e50;padding-top:12px;color:#c2c9db;font-size:13px;}
+#callMore summary{cursor:pointer;padding:7px 0;}
+#watchPanel{padding:14px;background:#10131d;border:1px solid #373e51;border-radius:18px;margin:14px 0;}
+.watch-header{display:flex;align-items:center;gap:10px;}
+.watch-logo{background:#e84553;color:#fff;display:grid;place-items:center;border-radius:9px;width:36px;height:28px;flex:none;font-size:15px;}
+.watch-header h3{margin:0;font-size:16px;}
+.watch-header small{font-size:11px;}
+.watch-form{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+#watchPanel .watch-form input{flex:1;min-width:140px;margin:0;}
+#watchPanel button{font-size:12px;padding:9px 12px;}
+#ytMount{width:100%;min-height:200px;aspect-ratio:16/9;background:#07080c;border-radius:10px;overflow:hidden;}
+#ytMount iframe,#ytMount #ytPlayer{width:100%;height:100%;min-height:200px;display:block;border:0;}
+.watch-volume{font-size:12px;color:#cbd2e4;}
+.watch-volume output{float:right;}
+.watch-options{margin:10px 0;}
+#ytStatus{font-size:12px;}
+body.in-call #closeEffects{display:inline-flex!important;margin-bottom:12px;}
+@media(max-width:360px){#room .call-dock button{font-size:10px;}.call-dock{gap:5px;}}
+/* YouTube Together 3.3 */
+.yt-collab{font-size:12px;color:#c8cde0;display:flex;align-items:center;gap:8px}.yt-search{border:1px solid #31374b;border-radius:12px;padding:10px;margin:12px 0}.yt-search summary{cursor:pointer;font-size:12px;color:#c4c8e6}.yt-search p{font-size:12px;margin:7px 0}.yt-controls{display:flex;gap:8px;justify-content:center;align-items:center;padding-top:12px}.yt-controls button{min-width:42px;min-height:42px;font-size:19px!important;padding:5px!important}.yt-controls #ytPlay{border-radius:50%;width:50px;height:50px;background:#6556dd}.yt-controls [aria-pressed=true]{background:#6556dd!important}#ytQueueBox{border-top:1px solid #33394a;padding-top:10px;margin-top:12px}#ytQueueBox h4{margin:4px 0;font-size:14px}#ytCount{color:#a3a9bd;font-size:11px;font-weight:400}.yt-track{font-size:11px;margin:4px 0;color:#b3bafa}#ytQueue{list-style:none;margin:0;padding:0;max-height:300px;overflow:auto}.yt-item{display:flex;align-items:center;gap:9px;border-radius:10px;padding:8px;margin:4px 0;background:#252a3a}.yt-item.current{border:1px solid #8c83f5;background:#343252}.yt-item .yt-item-text{flex:1;min-width:0;overflow-wrap:anywhere;font-size:12px}.yt-item small{display:block;font-size:10px}.yt-item button{flex:none;padding:7px!important}.yt-item img{width:72px;height:42px;object-fit:cover;border-radius:5px}#ytResults{max-height:300px;overflow:auto}

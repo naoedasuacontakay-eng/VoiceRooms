@@ -1,0 +1,10 @@
+VOICEROOMS 3.3 — YOUTUBE TOGETHER
+
+Publicação: extraia os arquivos deste ZIP na raiz do repositório VoiceRooms (GitHub Pages) ou publique o ZIP completo no Cloudflare Pages. Não publique somente o arquivo ZIP no GitHub: o index.html deve ficar na raiz da pasta publicada. Use a versão 3.3 nos aparelhos de todos os participantes.
+
+1. Crie uma chamada, abra YouTube e cole um link de vídeo ou playlist (youtube.com/playlist?list=... ou watch?v=...&list=...). O anfitrião inicia a reprodução no player oficial.
+2. Os amigos tocam em Assistir junto. O anfitrião controla a reprodução. A fila é compartilhada; habilite a opção de colaboração para que os amigos possam adicionar itens. Os controles de volume são locais.
+3. O botão de embaralhar afeta os próximos itens da fila; repetir repete toda a fila. O YouTube gerencia a reprodução de faixas dentro de cada playlist. O anfitrião pode avançar, voltar, escolher ou remover itens.
+4. A busca por nome é opcional: crie uma chave em https://console.cloud.google.com/ e habilite YouTube Data API v3. Restrinja a chave à API e aos referenciadores HTTP(S) do site (ex.: https://naoedasuacontakay-eng.github.io/* e https://voicerooms.pages.dev/*). Preencha a chave no painel de busca para uso nesta aba ou configure youtube-config.js para disponibilizá-la aos visitantes. Uma chave de navegador é pública; não use credenciais secretas. As consultas consomem cota.
+5. O vídeo deve permitir incorporação; playlists privadas ou vídeos indisponíveis podem falhar. Cada aparelho reproduz pelo player oficial: anúncios, buffering, redes e restrições de reprodução/volume de iOS podem causar diferenças. Não há retransmissão do áudio do YouTube pela chamada. Use fones.
+6. Não é necessário mudar o servidor para a fila do YouTube; ela usa o canal de dados da chamada. O servidor existente ainda precisa estar funcionando. O APK que abre o mesmo domínio receberá a atualização do site após a publicação, desde que o WebView suporte a reprodução incorporada.
