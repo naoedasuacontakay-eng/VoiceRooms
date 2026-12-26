@@ -1,0 +1,41 @@
+VOICEROOMS 4.3  /  IMPACTO
+OFICINA E ENDURANCE
+
+COMO JOGAR
+Extraia o ZIP. Abra arena.html no navegador para entrar direto no jogo ou index.html para acessar o VoiceRooms. No celular, abra no navegador com JavaScript habilitado. A prévia do app Arquivos pode não executar jogos. O modo solo funciona sem rede. Se o aparelho for mais antigo, ative Leve na garagem.
+
+Para testar agora, abra Endurance, escolha Le Mans ou Interlagos e toque em Treino grátis. São duas voltas com bots, sem taxa, prêmio ou recorde. Na primeira volta, peça revezamento antes da reta dos boxes para ver o serviço completo.
+
+OFICINA
+Escolha um carro e abra Oficina. Arraste para girar a câmera, toque em Ampliar para chegar mais perto ou em Frente para centralizar. Selecione uma peça tocando nela ou pelo menu Componente. A câmera mostra o carro aberto e as peças instaladas. O compartimento é uma representação estilizada, inclusive nos carros de motor central e no Fórmula.
+
+Meu carro mostra os componentes instalados e o estoque da categoria. Na Loja, escolha exatamente a peça desejada entre 30 opções. O preço é o dobro da caixa da mesma raridade. A compra vai para o estoque. Toque em Instalar no carro para assistir à retirada, ao encaixe e à solda dos suportes. Os pneus recebem aperto na roda. A peça trocada volta ao estoque, e cada carro guarda seu próprio conjunto. Ajustes abre a configuração do carro e os atributos do personagem.
+
+Caixas mantém as seis raridades da versão anterior. A caixa dá uma peça da raridade escolhida ou superior. Consulte as chances antes de abrir. Use apenas CR do jogo, ganhos ao concluir partidas. Saldo, estoque e montagens da 4.2 usam o mesmo armazenamento local.
+
+ENDURANCE
+Le Mans e Interlagos têm traçados compactos e estilizados, com cerca de 3,08 km e 2,42 km no jogo. São interpretações em escala reduzida, com marcas fictícias, torcida animada, bandeiras, câmeras de abertura e luzes de largada. Qualquer modelo já liberado na garagem pode participar.
+
+Prova       Voltas     Inscrição       1º lugar     2º lugar     3º lugar
+Curta           20      2.000 CR      20.000 CR    10.000 CR     4.000 CR
+Média           60      5.000 CR      50.000 CR    25.000 CR    10.000 CR
+Grande         120     10.000 CR     100.000 CR    50.000 CR    20.000 CR
+
+Cada participante paga uma vez na largada. O pagamento bruto é individual pela posição do seu carro, inclusive para o reserva. Os dois carros da equipe pontuam separadamente. Do 4º ao 8º não há prêmio. Abandonar a prova perde a inscrição. O placar local separa pista e duração.
+
+CONTROLES
+W ou seta para cima acelera. S ou seta para baixo freia. A e D ou as setas laterais mudam a linha da curva. A direção acompanha o traçado. Desative Ajuda nas curvas para decidir a frenagem. Shift usa nitro, Espaço permite derrapar e Esc abre o menu. K pula a abertura solo. No celular, use o analógico e os botões na tela.
+
+P ou Box programa serviço. T ou Revezar programa serviço com troca de piloto. Faça o pedido antes da entrada, aproximadamente 154 m antes da chegada. Se perder a entrada, aguarde a próxima volta. O carro vai automaticamente até o box da equipe. Só o seu box recebe destaque amarelo no chão e no mapa. Se o outro carro estiver lá, aguarde a liberação.
+
+A gasolina acaba, os pneus se desgastam e podem estourar. O painel mostra a vida restante dos pneus. Uma pane limita a velocidade até o reparo. O calor excessivo causa parada temporária e dano ao motor. O serviço inclui abastecimento, pneus, refrigeração e reparo. O cansaço só vale para equipes com 3 ou 4 jogadores humanos. Com 1 ou 2, inclusive no solo, a barra desaparece e o cansaço não afeta a pilotagem. Bots não entram na contagem. Se a equipe cair de 3 para 2 pessoas, o cansaço dos dois carros zera. O revezamento manual continua disponível. As regras de gasolina, pneus e motor continuam iguais. Quando ativo, o cansaço reduz potência e resposta de direção. O piloto que descansa se recupera e pode pedir o volante no próximo pit stop. Um bot reserva costuma devolver o carro após uma volta, se ainda houver outra pela frente.
+
+PAUSA E ONLINE
+A prova solo paga salva o progresso periodicamente e na pausa. Para continuar, use Endurance e Retomar no mesmo navegador. Há uma vaga para prova solo salva. Mantenha o armazenamento local ativo e use o mesmo endereço do jogo. Mudar o domínio, a pasta do arquivo, o aparelho ou limpar dados pode separar ou apagar o progresso.
+
+Para jogar com amigos, use a mesma versão em HTTPS com internet e PeerJS. Em Endurance, escolha Online, crie uma sala e compartilhe o código. Cada participante escolhe equipe, carro A ou B e vaga de titular ou reserva. O modelo do titular tem prioridade. Vagas livres são preenchidas por bots. Há quatro equipes de até quatro pessoas e dois carros por equipe. O anfitrião inicia após as confirmações. O menu online não pausa a prova. Mantenha a aba do anfitrião em primeiro plano.
+
+O jogo usa PeerJS e o navegador do anfitrião. Não há servidor de contas ou de economia para essas corridas. O pacote não publica o site. Em arquivos locais, use o modo solo se o navegador restringir conexões.
+
+VERIFICAÇÃO
+Simulações das seis combinações de pista e duração, dos sete modos anteriores e das trocas de piloto. Testes de loja, animação, pagamento e retomada no navegador em telas simuladas. Renderização das cenas em WebGL por software e no modo alternativo. Rede testada localmente com 16 vagas simuladas. Ainda falta validar uma partida entre redes reais e o desempenho em iPhone físico.
