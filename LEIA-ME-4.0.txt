@@ -1,0 +1,120 @@
+VOICEROOMS 4.0    /    IMPACTO
+Guia para a primeira partida
+
+Extraia o ZIP. Para jogar com sete bots, abra arena.html em um navegador com
+JavaScript e escolha Jogar solo. O jogo solo funciona sem internet, microfone
+ou conta. Para abrir o VoiceRooms completo, use index.html. O jogo de
+cavaleiros continua em castle.html.
+
+No iPhone, toque no ZIP no app Arquivos para extrair. A prévia do Arquivos
+pode mostrar a tela sem rodar o jogo. Nesse caso, o Safari precisa acessar
+os arquivos por um servidor web. Para usar o VoiceRooms com microfone, use
+HTTPS e mantenha as pastas e arquivos juntos. Este ZIP não publica o site.
+
+GARAGEM E CARREIRA
+
+Arraste o carro para girá-lo ou toque nas setas para trocar de modelo.
+Na Oficina, veja os atributos e escolha um ajuste de motor, refrigeração ou
+pneus. A tração influencia a arrancada. Nos carros de tração traseira,
+o desempenho melhora depois de aquecer os pneus. Os de tração integral
+Serra RS, Titã XL e Tatu Baja mantêm a aderência na terra.
+
+• Falcão V8, Kaori S, Serra RS, Tatu Baja e Puma XR têm 4 lugares.
+• Aurion 6R e Nebula GT têm 2. O Vórtice F tem um único lugar.
+• Titã XL leva 6 pessoas. Um drift brusco em alta pode capotar o SUV.
+• Coroa D tem 4 lugares e é o prêmio do desafio Rei do Drift.
+
+Na Carreira, faça 1.200 pontos de estilo, chegue entre os três primeiros
+no Circuito e passe por oito arcos causando pelo menos 40 de dano no
+Vale-tudo. Cada objetivo tem sua própria partida em Three Real Kings.
+Os três títulos liberam The Quaternary. Para vencer o quarto desafio,
+ganhe um rali com tração integral. Se precisar, o jogo seleciona o Serra RS.
+
+As partidas online no modo correspondente também valem para os desafios.
+Complete partidas para receber XP. Cada 125 XP liberam um ponto na Oficina,
+até 9 no total. Distribua entre munição, mecânica e segurança. O progresso
+fica no navegador e no aparelho em que você jogou, se o armazenamento local
+estiver disponível. Limpar os dados do navegador pode apagar o progresso.
+
+MODOS
+
+• Destruição — último sobrevivente ou maior vida após 5 minutos. Abates
+  e dano desempatam. As carcaças permanecem como obstáculos.
+• Circuito — 3 voltas, 8 arcos por volta. Siga a seta e o arco verde.
+• Estilo — 2 minutos para somar saltos e drifts. Emende as manobras.
+• Vale-tudo — 2 minutos para marcar com estilo, dano, abates, arcos e caixas.
+• Rali — 3 voltas em terra com arcos alternados por dentro e por fora.
+
+No Circuito e no Rali, depois da primeira chegada, os demais jogadores
+têm até 16 segundos para terminar dentro do tempo da prova. Exceto em
+Destruição, um carro destruído volta em 4 segundos. O escudo inicial
+de 5 segundos é opcional em Modo de jogo. Ali também dá para desligar
+a ajuda nas curvas. Na sala online, o anfitrião decide sobre o escudo.
+
+PILOTAGEM, COMBATE E REPARO
+
+• WASD ou setas dirigem. No celular, arraste o analógico e use os pedais.
+  Segure o freio para dar ré. O botão com marcas de pneus ou Espaço ativa
+  o drift. O raio ou Shift usa o nitro. Esc abre o menu.
+• A barra verde mostra a vida, a azul mostra o nitro e a laranja indica
+  o calor do motor. Solte o nitro para esfriar. Se superaquecer, o motor
+  explode e para por até 5 segundos. Acelere para empurrar o carro.
+• F atira com mira assistida. B solta uma mina. Q envia um tripulante
+  para sabotar um rival a menos de 9,5 m, roubar nitro e bloquear o uso
+  das armas e do nitro por 2,8 s. Ele volta em seguida. Disponível em
+  Destruição e Vale-tudo. O Fórmula não leva um segundo ocupante.
+• Segure E ou o botão da chave para consertar e resfriar em movimento.
+  Uma batida pode tirar o mecânico de ação. No Fórmula, pare para reparar.
+• Pare 1,4 s na cruz verde para ganhar até 38 de vida e repor recursos.
+  O intervalo entre pit stops é de 28 s. Caixas azuis dão suprimentos.
+• No celular, prefira a horizontal. Use Leve para reduzir os gráficos
+  e limitar a 30 quadros por segundo. Sem WebGL, a câmera muda para cima.
+  A tela cheia depende do navegador.
+
+EQUIPE E SALAS
+
+Em Online, crie uma sala e compartilhe o código de seis caracteres.
+Até oito pessoas podem jogar. Antes da largada, cada participante vota
+no modo. O voto do anfitrião desempata se fizer parte do empate. Caso
+contrário, vale o primeiro dos modos empatados na lista.
+
+O anfitrião pilota. Cada convidado pode pilotar ou escolher o carro de
+outro piloto enquanto houver assentos. O artilheiro tem mira mais ampla
+e o mecânico repara mais rápido. O passageiro pode pedir drift com C.
+O piloto mantém o volante. Os tripulantes compartilham munição, kit,
+pontos e resultado do carro. Os bots dirigem os carros restantes.
+Quem entrar após a largada assume um bot disponível.
+
+O anfitrião calcula a partida e precisa manter a aba ativa. Ele pode
+iniciar a revanche. Para mudar a composição da equipe ou votar de novo,
+crie outra sala. O menu online não pausa a partida. A saída do anfitrião
+encerra a sala. A rede usa PeerJS pela internet. Redes restritas podem
+impedir a conexão direta. Todos precisam usar a versão 4.0.
+
+Para usar voz, entre em uma chamada do VoiceRooms e abra Atividades >
+Impacto 3D. A chamada permanece atrás do jogo e comporta até 6 pessoas.
+O código da chamada é separado do código da partida.
+
+CASTLE BREACHERS
+
+Abra castle.html para jogar solo. Para até 6 jogadores, entre em uma
+chamada do VoiceRooms e use Atividades > Castle Breachers. O anfitrião
+inicia a campanha. Escolha entre os seis cavaleiros. No Arsenal, ajuste
+a sensibilidade, distribua os pontos e troque de espada. São 30 armas
+ao longo dos capítulos. A Quebra-mundos derruba inimigos comuns com
+um golpe e respeita as fases de vulnerabilidade dos chefes.
+
+WASD ou setas para andar. J para atacar, I para golpe forte, Espaço
+para pular, K para magia, L para defender ou reanimar um aliado próximo,
+B para o arco a partir do nível 10. Pule e ataque em sequência para
+combos aéreos. Na tela de toque use os ícones correspondentes.
+Siga para a direita depois de derrotar os inimigos de cada setor.
+
+A arena inclui o motor gráfico, a simulação e a interface dentro
+de arena.html. A campanha integrada usa breachers-core.js, breachers-ui.js
+e breachers.css. A cópia solo também inclui o código dentro de castle.html.
+A fonte Barlow Condensed está licenciada conforme LICENCA-Barlow.txt.
+
+Testes locais de simulação e renderização executados. Rede simulada
+com oito participantes. Não validado em iPhone físico ou entre redes
+reais. As pontes opcionais de Minecraft não constavam na versão de origem.
