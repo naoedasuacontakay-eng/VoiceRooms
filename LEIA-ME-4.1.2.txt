@@ -1,0 +1,187 @@
+VOICEROOMS 4.1.2    /    IMPACTO
+Guia para a primeira partida
+
+Extraia o ZIP. Para jogar com sete bots, abra arena.html em um navegador com
+JavaScript e escolha Jogar solo. O jogo solo funciona sem internet, microfone
+ou conta. Para abrir o VoiceRooms completo, use index.html. O jogo de
+cavaleiros continua em castle.html.
+
+No iPhone, toque no ZIP no app Arquivos para extrair. A prévia do Arquivos
+pode mostrar a tela sem rodar o jogo. Nesse caso, o Safari precisa acessar
+os arquivos por um servidor web. Para usar o VoiceRooms com microfone, use
+HTTPS e mantenha as pastas e arquivos juntos. Este ZIP não publica o site.
+
+FARÓIS RETRÁTEIS
+
+O Coroa D, o Kitsune 86 e o Hayate RX têm apenas um par de faróis.
+Na garagem, toque ou clique no carro para recolher ou abrir os faróis.
+Arraste para girar e ver a frente. Com o carro em foco, você também
+pode usar Enter ou Espaço. Na pista, os faróis ficam abertos.
+Você pode conferir o Coroa D na garagem antes de desbloqueá-lo.
+
+ANIMAÇÕES DOS TRIPULANTES
+
+Na garagem, toque no capacete para ver a roupa em um personagem 3D em
+movimento. Para ver o mecânico em ação, escolha um modelo com pelo menos
+dois assentos. Selecione Destruição, volte a Modo de jogo, marque Treinar
+como carona, escolha Mecânico e confirme. Toque em Treinar e depois na
+chave ou em E. O personagem se apoia na carroceria e usa a ferramenta.
+Os movimentos respondem à velocidade e à inclinação do carro. O salto
+de sabotagem e os passos ao empurrar um carro também foram animados.
+
+DRIFT JAPÃO    /    PASSO SAKURA
+
+Em arena.html, abra Modo de jogo, escolha Drift Japão e toque em Jogar solo.
+Outra opção é abrir Pistas, selecionar Drift e tocar em Selecionar Passo Sakura.
+Comece com o Kitsune 86 ou o Kaori S e mantenha a assistência nas curvas.
+Acelere nas retas. Quando surgir o aviso dos 180°, solte o nitro. Ao virar,
+segure o botão com marcas de pneus ou Espaço e solte ao alinhar na saída.
+
+A descida fictícia no Japão tem 966 m, 64 m de desnível, 16 setores e cinco
+curvas de 180°. Você tem até dois minutos. Cada setor vale 55 pontos, e a
+chegada rende de 500 para o primeiro até 150 para o oitavo. O drift soma
+pontos enquanto o carro avança em trecho novo. Entre quem cruzou a linha,
+vence a maior pontuação. Sem armas, caixas ou pit stop na montanha.
+Depois da chegada do último jogador, os bots têm até 8 s para concluir.
+
+Os bots aceleram nas retas, calculam a frenagem, tentam ultrapassar pelo
+lado livre e podem fechar o lado de dentro quando o rival ainda vem atrás.
+No solo de Drift Japão, os quatro especialistas são Jato no Kitsune 86,
+Fúria no Kaori S, Pixel no Hayate RX e Faísca no Akari Z. Na sala online,
+jogadores podem ocupar essas vagas.
+
+PISTAS E PLACARES
+
+Serra Rubra, Curvas do Tapajós e Zigue-zague são traçados na mesma arena.
+O anfitrião escolhe um deles antes de criar a sala. Drift Japão tem sua
+própria montanha. Abra a bandeira na garagem para conferir o top 5 de cada
+pista e modalidade. Circuito e Rali registram tempo total e melhor volta.
+Vale-tudo e Drift Japão registram pontos. Treino e provas de volta ou
+descida sem chegada ficam fora. Os recordes são locais a este navegador.
+
+PERSONAGENS E CARONAS
+
+Na Oficina, abra Guarda-roupa e mude o macacão, o capacete e a viseira.
+As escolhas ficam salvas neste navegador se o armazenamento estiver ativo.
+Para testar, escolha um carro com 2 ou mais lugares. Em Modo de jogo,
+marque Treinar como carona, selecione sua função, confirme e toque em
+Treinar. Um bot dirige. O treino não dá XP nem altera recordes.
+
+Os caronas veem de dentro, pelos vidros transparentes. Arraste a tela ou
+use as setas para mirar em 360°. Toque na bússola ou use R para centralizar.
+Em Destruição e Vale-tudo, use F ou o botão de tiro. A munição é compartilhada.
+O artilheiro tem cadência de tiro mais alta. O piloto fica em terceira pessoa.
+
+No treino de Mecânico o carro começa danificado. Toque na chave ou aperte E
+para se pendurar do lado de fora. A câmera passa para terceira pessoa.
+Aperte na faixa verde (Espaço) e toque nos números na ordem indicada
+(teclas 1 a 3) para acelerar o conserto por dois segundos. E ou Entrar
+interrompe o reparo. Ao concluir, a câmera volta à cabine. O cabo é visual,
+sem movimentação livre a pé.
+
+GARAGEM E CARREIRA
+
+Arraste o carro para girá-lo ou toque nas setas para trocar de modelo.
+Na Oficina, veja os atributos e escolha um ajuste de motor, refrigeração ou
+pneus. A tração influencia a arrancada. Nos carros de tração traseira,
+o desempenho melhora depois de aquecer os pneus. Os de tração integral
+Serra RS, Titã XL, Tatu Baja, Trovão XT e Yuki R mantêm a aderência na terra.
+
+• Falcão V8, Kaori S, Serra RS, Tatu Baja e Puma XR têm 4 lugares.
+• Aurion 6R e Nebula GT têm 2. O Vórtice F tem um único lugar.
+• Titã XL leva 6 pessoas. Um drift brusco em alta pode capotar o SUV.
+• Kitsune 86, Raijin GT, Trovão XT e Yuki R têm 4 lugares.
+• Hayate RX e Akari Z têm 2 lugares.
+• Coroa D tem 4 lugares e é o prêmio do desafio Rei do Drift.
+
+Na Carreira, faça 1.200 pontos de estilo, chegue entre os três primeiros
+no Circuito e passe por oito arcos causando pelo menos 40 de dano no
+Vale-tudo. Cada objetivo tem sua própria partida em Three Real Kings.
+Os três títulos liberam The Quaternary. Para vencer o quarto desafio,
+ganhe um rali com tração integral. Se precisar, o jogo seleciona o Serra RS.
+
+As partidas online no modo correspondente também valem para os desafios.
+Complete partidas para receber XP. Cada 125 XP liberam um ponto na Oficina,
+até 9 no total. Distribua entre munição, mecânica e segurança. O progresso
+fica no navegador e no aparelho em que você jogou, se o armazenamento local
+estiver disponível. Limpar os dados do navegador pode apagar o progresso.
+
+MODOS
+
+• Destruição — último sobrevivente ou maior vida após 5 minutos. Abates
+  e dano desempatam. As carcaças permanecem como obstáculos.
+• Circuito — 3 voltas, 8 arcos por volta. Siga a seta e o arco verde.
+• Estilo — 2 minutos para somar saltos e drifts. Emende as manobras.
+• Vale-tudo — 2 minutos para marcar com estilo, dano, abates, arcos e caixas.
+• Rali — 3 voltas em terra com arcos alternados por dentro e por fora.
+• Drift Japão — descida por pontos no Passo Sakura.
+
+No Circuito e no Rali, depois da primeira chegada, os demais jogadores
+têm até 16 segundos para terminar dentro do tempo da prova. Exceto em
+Destruição, um carro destruído volta em 4 segundos. Não há escudo na largada nem no retorno. A assistência nas curvas é opcional.
+
+PILOTAGEM, COMBATE E REPARO
+
+• WASD ou setas dirigem. No celular, arraste o analógico e use os pedais.
+  Segure o freio para dar ré. O botão com marcas de pneus ou Espaço ativa
+  o drift. O raio ou Shift usa o nitro. Esc abre o menu.
+• A barra verde mostra a vida, a azul mostra o nitro e a laranja indica
+  o calor do motor. Solte o nitro para esfriar. Se superaquecer, o motor
+  explode e para por até 5 segundos. Acelere para empurrar o carro.
+• Como piloto, F atira com mira assistida. B solta uma mina. Q envia um tripulante
+  para sabotar um rival a menos de 9,5 m, roubar nitro e bloquear o uso
+  das armas e do nitro por 2,8 s. Ele volta em seguida. Disponível em
+  Destruição e Vale-tudo. O Fórmula não leva um segundo ocupante.
+• Segure E ou o botão da chave para consertar e resfriar em movimento.
+  Uma batida pode tirar o mecânico de ação. No Fórmula, pare para reparar.
+• Pare 1,4 s na cruz verde para ganhar até 38 de vida e repor recursos.
+  O intervalo entre pit stops é de 28 s. Caixas azuis dão suprimentos.
+• No celular, prefira a horizontal. Use Leve para reduzir os gráficos
+  e limitar a 30 quadros por segundo. Sem WebGL, há renderização em
+  software. No modo leve sem WebGL, o piloto usa visão de cima na arena.
+  A tela cheia depende do navegador.
+
+EQUIPE E SALAS
+
+Em Online, crie uma sala e compartilhe o código de seis caracteres.
+Até oito pessoas podem jogar. Antes da largada, cada participante vota
+no modo. O voto do anfitrião desempata se fizer parte do empate. Caso
+contrário, vale o primeiro dos modos empatados na lista.
+
+O anfitrião pilota. Cada convidado pode pilotar ou escolher o carro de
+outro piloto enquanto houver assentos. O artilheiro dispara mais rápido
+e o mecânico repara mais rápido. O passageiro pode pedir drift com C.
+O piloto mantém o volante. Os tripulantes compartilham munição, kit,
+pontos e resultado do carro. Os bots dirigem os carros restantes.
+Quem entrar após a largada assume um bot disponível.
+
+O anfitrião calcula a partida e precisa manter a aba ativa. Ele pode
+iniciar a revanche. Para mudar a composição da equipe ou votar de novo,
+crie outra sala. O menu online não pausa a partida. A saída do anfitrião
+encerra a sala. A rede usa PeerJS pela internet. Redes restritas podem
+impedir a conexão direta. Todos precisam usar a versão 4.1.2.
+
+Para usar voz, entre em uma chamada do VoiceRooms e abra Atividades >
+Impacto 3D. A chamada permanece atrás do jogo e comporta até 6 pessoas.
+O código da chamada é separado do código da partida.
+
+CASTLE BREACHERS
+
+Abra castle.html para jogar solo. Para até 6 jogadores, entre em uma
+chamada do VoiceRooms e use Atividades > Castle Breachers. O anfitrião
+inicia a campanha. Escolha entre os seis cavaleiros. No Arsenal, ajuste
+a sensibilidade, distribua os pontos e troque de espada. São 30 armas
+ao longo dos capítulos. A Quebra-mundos derruba inimigos comuns com
+um golpe e respeita as fases de vulnerabilidade dos chefes.
+
+WASD ou setas para andar. J para atacar, I para golpe forte, Espaço
+para pular, K para magia, L para defender ou reanimar um aliado próximo,
+B para o arco a partir do nível 10. Pule e ataque em sequência para
+combos aéreos. Na tela de toque use os ícones correspondentes.
+Siga para a direita depois de derrotar os inimigos de cada setor.
+
+A arena inclui o motor gráfico, a simulação e a interface dentro
+de arena.html. A campanha integrada usa breachers-core.js, breachers-ui.js
+e breachers.css. A cópia solo também inclui o código dentro de castle.html.
+A fonte Barlow Condensed está licenciada conforme LICENCA-Barlow.txt.
+

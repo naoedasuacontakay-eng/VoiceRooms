@@ -1,0 +1,13 @@
+VOICEROOMS 4.2 — IMPACTO
+
+Abra arena.html ou acesse Impacto pelo index.html. Para jogar online, publique os arquivos em HTTPS e use a mesma versão em todos os dispositivos; PeerJS precisa de internet. Não foi publicado nenhum site nesta entrega.
+
+OFICINA: Abra Oficina > Caixas e peças 3D. Créditos CR são conquistados ao terminar partidas, sem dinheiro real. Os XP anteriores podem ser convertidos uma única vez em saldo inicial na migração. São seis caixas, com chances exibidas antes da compra; a raridade mínima é garantida. Cinco categorias de peça, 30 modelos de peças, prévia giratória e inventário local. A instalação afeta potência, nitro, aceleração, aderência ou temperatura, dependendo da peça; trocar uma peça devolve a anterior ao inventário. Cada carro tem sua configuração salva separadamente neste navegador.
+
+PISTAS: No menu de modos, escolha o traçado. Pequena: 3 voltas. Média: raio do traçado x1,45 e 4 voltas. Grande: x1,9 e 5 voltas. Cada tamanho tem seu placar local. Passo Sakura conserva a descida de montanha original.
+
+CORRIDA DE RUA: use o modo Corrida de rua. Quatro viaturas virtuais perseguem os carros, tentam bloquear o próximo arco e aplicam choque que reduz velocidade e bloqueia nitro/armas temporariamente. Após a chegada, passe por mais 3 arcos e fique pelo menos 13 m longe das viaturas por 3 segundos seguidos, dentro de 40 segundos. A posição de chegada e a fuga são registradas separadamente. A vitória exige despistar a polícia. Cenário fictício em circuito fechado.
+
+BOTS: em modos sem armas, antecipam carros próximos, evitam batidas deliberadas, defendem a linha e tentam ceder espaço; ainda podem ocorrer colisões acidentais. Nos modos com combate, podem raspar a carroceria após os primeiros segundos. Destruição tem saída inicial menos agressiva. Novos amassados irregulares e marcas laterais nas malhas não equivalem à simulação física de metal de um jogo AAA.
+
+TESTES: sintaxe JavaScript; 19 partidas simuladas; 60.000 sorteios em seis categorias; renderização por software das 30 peças e conferência das 16 malhas de veículos danificados. Teste de interface completo no navegador não executado (acesso a arquivo local bloqueado pelo ambiente). Não validado em iPhone físico ou multiplayer entre redes reais. Castle Breachers preservado.
