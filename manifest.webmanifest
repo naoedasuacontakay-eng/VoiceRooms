@@ -2,5 +2,5 @@
   "id":"./", "name":"VoiceRooms", "short_name":"VoiceRooms", "lang":"pt-BR", "description":"Chamadas, mensagens e jogos com amigos.",
   "start_url":"./index.html", "scope":"./", "display":"standalone", "background_color":"#111321", "theme_color":"#111321",
   "icons":[{"src":"vr-icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"vr-icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}],
-  "shortcuts":[{"name":"Mensagens","url":"./mensagens.html"},{"name":"Tutorial de PWA","url":"./tutorial-pwa.html"}]
+  "shortcuts":[{"name":"Impacto","url":"./arena.html"},{"name":"Castle Breachers","url":"./castle.html"},{"name":"Mensagens","url":"./mensagens.html"},{"name":"Tutorial de PWA","url":"./tutorial-pwa.html"}]
 }

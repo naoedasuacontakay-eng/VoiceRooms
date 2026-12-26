@@ -23,3 +23,53 @@
 @media (orientation:portrait){
   #cbTouch #cbPad{ transform:translateY(-8px); }
 }
+
+/* 3.9.1 */
+#cbPanel{background:linear-gradient(155deg,#1a283b,#0d1422 75%);border:1px solid #5b7092}
+#cbHeader h3{font:italic 900 20px/1 system-ui;letter-spacing:-.04em}
+#cbHeader button{min-height:34px;color:#e1ecff;border-color:#436080;background:#25334b}
+#cbChoices{gap:10px}
+#cbChoices button{background:linear-gradient(160deg,#283448,#172133);min-height:78px;border-radius:14px;font-size:17px}
+#cbChoices button span{margin-top:5px;font-size:12px}
+#cbChoices button[aria-pressed=true]{box-shadow:0 0 0 2px #fff4c0;color:#101e33}
+#cbPanel #cbStart{background:#ffd175!important;color:#171a28;font-size:17px;border:0;min-height:46px}
+#cbPanel button{cursor:pointer}
+#cbPanel #cbPad{transform:none;margin:0 0 0 6px;width:clamp(90px,26vw,132px);background:radial-gradient(circle,#5b72985e 0 42%,#1a2844a8 43% 66%,#52699099 67%);box-shadow:inset 0 0 18px #0b1726;border:2px solid #cee2ff9e}
+#cbPanel #cbStick{background:radial-gradient(circle at 35% 30%,#ffe6ab,#e3a451 70%,#8f4d25);width:42%;height:42%;border:2px solid #fff2c7}
+#cbPanel #cbActions{display:grid;grid-template-columns:repeat(3,var(--cb-size));gap:6px;--cb-size:clamp(40px,12vw,58px)}
+#cbPanel #cbTouch #cbActions button{padding:0;pointer-events:auto;display:flex;justify-content:center;align-items:center;width:var(--cb-size);height:var(--cb-size);min-height:0;box-shadow:inset 0 -4px 0 #0812225c,0 3px 6px #12142433;border-radius:50%;font-size:23px;border:2px solid #fdd693;background:linear-gradient(155deg,#765336,#3a2930);touch-action:none}
+#cbPanel #cbTouch #cbActions button svg{width:56%;height:56%}
+#cbPanel #cbTouch #cbActions [data-cb=g]{background:linear-gradient(#33658c,#192f51);border-color:#8cddff}
+#cbPanel #cbTouch #cbActions [data-cb=m]{background:linear-gradient(#663898,#311e4c);border-color:#d398ff}
+#cbPanel #cbTouch #cbActions [data-cb=h]{background:linear-gradient(#9f3c33,#532329);border-color:#ff966c}
+#cbPanel #cbTouch #cbActions [data-cb=j]{background:linear-gradient(#1c7375,#13393e);border-color:#79edd8}
+#cbPanel #cbTouch #cbActions button.pressed{filter:brightness(1.6);transform:scale(.88)}
+#cbPanel #cbStats{gap:7px;padding:8px;border:1px solid #3c4861;border-radius:11px;background:#131f31;justify-content:center}
+#cbPanel #cbSword{width:min(300px,100%);height:38px;font-size:14px;color:#ffdc8d}
+#cbPanel #cbStats label{font-size:12px;display:flex;align-items:center;gap:8px}
+#cbPanel #cbSense{width:96px;accent-color:#ffc560}
+#cbPanel #cbStats[hidden],#cbPanel #cbTouch[hidden],#cbPanel #cbPanelStats[hidden],#cbPanel #cbSkip[hidden],#cbPanel #cbReset[hidden]{display:none!important}
+#cbSkip{position:absolute;z-index:8;bottom:8px;right:8px}
+#cbPanel.cb-wide #cbArena{background:#0c1420}
+#cbPanel.cb-wide #cbGame{position:relative}
+#cbPanel.cb-wide #cbTouch{margin:5px 0 0;padding:0 8px}
+#cbPanel.cb-wide #cbStats{position:absolute;top:4px;left:50%;transform:translateX(-50%);box-shadow:0 6px 30px #0007;width:min(90%,450px);z-index:10;padding:12px}
+#cbPanel.cb-wide #cbGame>small{display:none}
+#cbPanel.cb-wide #cbLobby{margin:auto;width:min(100%,570px);text-align:center}
+#cbPanel.cb-wide #cbStatus{min-height:0;text-align:center}
+#cbPanel.cb-wide #cbPanelStats{color:#ffd082}
+@media(orientation:landscape){
+ #cbPanel.cb-wide #cbStatus{display:none}
+ #cbPanel.cb-wide #cbTouch{position:absolute;left:0;right:0;bottom:4px;pointer-events:none;z-index:3}
+ #cbPanel.cb-wide #cbTouch #cbPad{margin:0 0 0 6px;transform:none;pointer-events:auto;width:clamp(86px,30vh,148px)}
+ #cbPanel.cb-wide #cbActions{--cb-size:clamp(39px,13vh,70px);pointer-events:auto}
+ #cbPanel.cb-wide #cbTouch #cbActions button{width:var(--cb-size);height:var(--cb-size);opacity:.88}
+ #cbPanel.cb-wide #cbSkip{right:50%;transform:translateX(50%);bottom:6%}
+ #cbPanel.cb-wide #cbTouch #cbActions button[hidden]{display:none!important}
+}
+@media(max-width:580px){
+ #cbHeader h3{font-size:14px}#cbPanel #cbHeader button{font-size:11px;padding:3px 6px}
+ #cbPanel #cbChoices button{font-size:13px;padding:4px}
+}
+@media(max-width:410px){#cbPanel #cbHeader h3{display:none}#cbPanel #cbHeader{justify-content:space-between}}
+@media(max-height:440px){#cbPanel #cbChoices button{min-height:46px;font-size:14px}#cbPanel #cbLobby p{margin:7px}#cbPanel #cbHeader h3{font-size:15px}#cbPanel #cbHeader button{min-height:29px}}
