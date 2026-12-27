@@ -1,0 +1,290 @@
+IMPACTO    /    BOX 27
+Roteiro da campanha   •   Temporada 1   •   Versão 4.5
+
+A última volta
+
+Há sete anos, a Aurion liderava em Le Mans. A poucos minutos da vitória, Lia chamou o carro 27 de volta ao box. Quem assistiu à corrida lembra da ordem. A transmissão deixou de fora os segundos que vieram antes.
+
+Hoje, um piloto desconhecido ajuda Lia a erguer a porta de aço da antiga garagem. Para levar a Aurion de volta à França, a nova equipe precisa das assinaturas de quatro Reis. Cada um guardou uma parte daquela volta.
+
+ELENCO
+
+Você — piloto estreante da Aurion. Na campanha em grupo, suas falas representam a equipe.
+Lia — chefe de mecânica do Box 27. Passou sete anos ouvindo a mesma pergunta.
+Dante — Rei da Velocidade. Venceu a corrida que a Aurion abandonou.
+Ren — Rei do Drift. Lê o movimento de uma roda como se fosse uma assinatura.
+Bento — Rei do Equilíbrio. Coleciona troféus e gravações de rádio.
+Raul — Rei do Off-road. Ainda guarda uma peça do carro 27.
+
+
+────────────────────────────────────────
+
+CAPÍTULO 01    /    A PORTA DE AÇO
+Serra Rubra   •   Seletiva
+
+[ Oficina do Box 27 ]
+
+Lia — Ei, novato. Segura essa porta pra mim. Faz sete anos que ela não sobe até o fim.
+Você — Box 27… Foi daqui que a Aurion saiu pra correr em Le Mans?
+
+[ Rádio da equipe ]
+
+Rádio antigo — Última volta. O 27 lidera! Espera aí… Lia está chamando o carro de volta!
+
+[ Oficina do Box 27 ]
+
+Lia — É. Ainda me perguntam por que eu fiz aquilo. Hoje eu quero saber outra coisa. Você sabe correr em equipe?
+
+[ Na pista ]
+
+Você — Tem uma vaga na seletiva. Que nome eu ponho na ficha?
+Lia — Aurion. E deixa espaço. Vai caber mais gente nessa ficha.
+
+PROVA
+
+Complete o circuito entre os 5 primeiros.
+A reta termina no arco verde. Freie antes de virar.
+
+Se a equipe falhar
+Lia • A porta já está aberta. Agora freia antes da curva e sai acelerando.
+
+Se a equipe vencer
+
+[ Oficina do Box 27 ]
+
+Lia — Passamos! Eu tinha guardado este rádio pra vender. Acho que vou precisar dele.
+
+[ Rádio da equipe ]
+
+Dante — Box 27 na frequência? Aqui é o Dante. Pra chegar a Le Mans, vocês precisam da assinatura dos quatro Reis.
+
+[ Na pista ]
+
+Lia — O primeiro já ligou. E ele adora apostar a assinatura dele numa reta.
+
+Bônus na primeira conclusão  ·  350 CR
+
+
+────────────────────────────────────────
+
+CAPÍTULO 02    /    SETE DÉCIMOS
+Curvas do Tapajós   •   Rei da Velocidade
+
+[ Na pista ]
+
+Dante — Na última volta em Le Mans eu vinha sete décimos atrás do 27. Daí ele entrou no box e eu ganhei.
+
+[ Rádio da equipe ]
+
+Você — E guardou o tempo até hoje?
+
+[ Na pista ]
+
+Dante — Guardei a volta inteira. Se cruzar a linha antes de mim, eu te mostro.
+
+PROVA
+
+Cruze a linha de chegada antes de Dante.
+Guarde o nitro para a saída das chicanes.
+
+Se a equipe falhar
+Dante • Você gastou o fôlego cedo. Me pega na saída da última chicane.
+
+Se a equipe vencer
+
+[ Rádio da equipe ]
+
+Dante — Aqui. Olha a gravação a bordo. Na reta, a traseira do 27 dá dois pulos. Achei que o piloto tinha passado na zebra.
+Lia — A gente estava no meio do asfalto, Dante.
+
+[ Oficina do Box 27 ]
+
+Dante — Minha assinatura é de vocês. Levem a gravação pro Ren. Ele devia estar olhando no retrovisor naquela hora.
+
+Bônus na primeira conclusão  ·  500 CR
+Compra liberada  ·  Aurion 6R
+
+
+────────────────────────────────────────
+
+CAPÍTULO 03    /    MARCAS NA NEVE
+Passo Sakura · Japão   •   Rei do Drift
+
+[ Passo Sakura ]
+
+Ren — Todo mundo quer ver minha descida. Você é a primeira pessoa que veio me mostrar uma reta.
+
+[ Rádio da equipe ]
+
+Ren — Olha a roda de trás. O pneu está cheio, mas a roda está torta. Quem estava no rádio?
+
+[ Passo Sakura ]
+
+Você — Lia. Disseram que ela se assustou e mandou o carro parar.
+Ren — Quem sente uma roda escapar primeiro é o piloto. Vamos ver se você sente a sua. Quero 500 pontos até o vale.
+
+PROVA
+
+Chegue ao fim da descida com ao menos 500 pontos de drift.
+Faça o carro deslizar nas curvas e solte o freio de mão na saída.
+
+Se a equipe falhar
+Ren • Chega até o vale. Use toques curtos no drift e encadeie as curvas.
+
+Se a equipe vencer
+
+[ Passo Sakura ]
+
+Ren — Boa! Quase deu pra ler a sua placa pela janela. Assinei. Agora você pode comprar o Coroa D na loja.
+
+[ Rádio da equipe ]
+
+Ren — Naquela noite, o Bento gravou o rádio das equipes. Pergunta o que o piloto disse antes da ordem da Lia.
+
+[ Passo Sakura ]
+
+Você — Antes? Na gravação que passa na TV só dá pra ouvir a Lia.
+
+Bônus na primeira conclusão  ·  700 CR
+Compra liberada  ·  Coroa D
+
+
+────────────────────────────────────────
+
+CAPÍTULO 04    /    A FITA INTEIRA
+Zigue-zague   •   Rei do Equilíbrio
+
+[ Oficina do Box 27 ]
+
+Bento — Achei a fita. Tava debaixo da minha caixa de troféus. Faz tempo que ninguém mexe nela.
+
+[ Na pista ]
+
+Lia — Bento, o que custa apertar o play?
+Bento — Uma volta inteira pelos arcos e quarenta de dano. Quero ver se esse piloto consegue fazer duas coisas ao mesmo tempo.
+
+PROVA
+
+Passe por 8 arcos e cause 40 de dano em uma só prova.
+Alterne entre os arcos e os ataques. Os carros da equipe não recebem fogo amigo.
+
+Se a equipe falhar
+Bento • Oito arcos e quarenta de dano. Escolha um alvo na reta e freie cedo.
+
+Se a equipe vencer
+
+[ Rádio da equipe ]
+
+Piloto 27 · gravação — Lia, tá batendo atrás. A roda tá saindo! Se eu tirar o pé, o Dante passa. Eu continuo?
+Lia · gravação — Box, Raul. Agora. Eu assumo a decisão.
+
+[ Oficina do Box 27 ]
+
+Você — Raul? O Rei do Off-road era o piloto do 27?
+Bento — Era. E ficou com a peça que a gente tirou do carro. Leva a fita. Minha assinatura está na capa.
+
+Bônus na primeira conclusão  ·  850 CR
+Compra liberada  ·  Raijin GT
+
+
+────────────────────────────────────────
+
+CAPÍTULO 05    /    O PESO DA PEÇA
+Serra Rubra · terra   •   Rei do Off-road
+
+[ Pista de terra ]
+
+Raul — Trouxe a fita até aqui? Achei que a Lia já tivesse contado.
+
+[ Rádio da equipe ]
+
+Lia — Eu prometi que ia assumir a decisão. Essa parte eu cumpri.
+
+[ Pista de terra ]
+
+Raul — A corrida de hoje é minha última como Rei. Chega no pódio na minha frente que eu te entrego o que falta.
+
+PROVA
+
+Termine o rali entre os 3 primeiros, à frente de Raul.
+Na terra, uma tração integral facilita a retomada.
+
+Se a equipe falhar
+Raul • Me passe e segure o pódio. Um carro de tração integral ajuda na terra.
+
+Se a equipe vencer
+
+[ Oficina do Box 27 ]
+
+Raul — É o cubo da roda traseira. Olha a rachadura. Mais uma curva e aquela roda teria ido parar na arquibancada.
+Raul — Eu pedi ajuda. A Lia me trouxe de volta. Depois eu vi todo mundo culpar ela e fiquei quieto.
+
+[ Rádio da equipe ]
+
+Raul — Alô, transmissão? Aqui é Raul, piloto do 27. Deixa o microfone aberto. Eu devo uma explicação faz sete anos.
+
+[ Oficina do Box 27 ]
+
+Lia — Quatro assinaturas. A gente vai pra França. Raul, se quiser vir, pode começar carregando os pneus.
+
+Bônus na primeira conclusão  ·  1.200 CR
+Compra liberada  ·  Tatu Baja
+
+
+────────────────────────────────────────
+
+CAPÍTULO 06    /    BOX, AGORA
+Le Mans · França   •   Final de Endurance
+
+[ Grid de Le Mans ]
+
+Lia — Escuta a torcida. Faz sete anos que eu tento lembrar desse barulho.
+
+[ Oficina do Box 27 ]
+
+Raul — Dois carros prontos, rádio testado e quatro assinaturas num papel todo sujo de graxa.
+
+[ Grid de Le Mans ]
+
+Você — Lia, se você me chamar na última volta…
+
+[ Rádio da equipe ]
+
+Lia — Você vai me perguntar o motivo. E eu vou responder. Aqui todo mundo pode falar no rádio.
+
+[ Grid de Le Mans ]
+
+Você — Combinado, chefe. Box 27, entrando na pista.
+
+PROVA
+
+Faça uma parada e termine Le Mans no pódio com esse carro.
+8 voltas. Inscrição de 800 CR por pessoa. Use Box antes da reta de chegada.
+
+Se a equipe falhar
+Lia • O que vale é a próxima tentativa. Um dos nossos carros precisa parar no box e cruzar a linha no pódio.
+
+Se a equipe vencer
+
+[ Pódio ]
+
+Locução — Bandeirada em Le Mans! A Aurion está no pódio. A equipe do Box 27 voltou!
+
+[ Rádio da equipe ]
+
+Lia — Box. Agora.
+Você — Qual é o motivo, chefe?
+
+[ Pódio ]
+
+Lia — A foto. Dessa vez eu quero todo mundo nela.
+Raul — Deixa um espaço aí. Tem um garoto no portão perguntando se a gente precisa de piloto.
+
+[ Oficina do Box 27 ]
+
+Você — Manda ele segurar a porta. Ela ainda emperra no final.
+
+Bônus na primeira conclusão  ·  2.000 CR
+
+
+FIM    /    BOX 27

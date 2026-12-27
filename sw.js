@@ -1,5 +1,5 @@
 'use strict';
-const CACHE='voicerooms-pwa-430b', root=new URL('./',self.location.href);
+const CACHE='voicerooms-pwa-450', root=new URL('./',self.location.href);
 const local=p=>new URL(p,root).href;
 const offline=['arena.html','castle.html','offline.html','tutorial-pwa.html','pwa.css','vr-icon-180.png','vr-icon-192.png','vr-icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(offline.map(local))).then(()=>self.skipWaiting())));

@@ -1,0 +1,76 @@
+VOICEROOMS 4.5    /    IMPACTO
+BOX 27  •  CARREIRA SOLO E EM GRUPO
+
+Extraia o ZIP. Abra arena.html no navegador para jogar ou index.html para acessar o VoiceRooms completo. O Impacto-4.5.html separado contém o mesmo jogo e pode ser aberto sozinho em um navegador com JavaScript. No iPhone, a prévia do app Arquivos pode apenas exibir o documento. Para jogar no Safari, abra a página do jogo hospedada em HTTPS.
+
+PRIMEIRO CARRO
+
+Toque no nome do carro ou em Comprar. A Aurion deposita 900 CR uma vez para a primeira compra. Escolha o Puma XR por 650 CR, o Kitsune 86 por 850 CR ou o Falcão V8 por 900 CR. Confira o saldo e confirme o pagamento. O mesmo carro serve no modo história e no jogo livre.
+
+Ganhe mais CR terminando provas. Os carros dos Reis entram na loja depois que você vence o respectivo desafio na história ou na lista de desafios. A vitória libera a compra. Cada carro é pago uma só vez.
+
+Dante     Aurion 6R    6.500 CR
+Ren       Coroa D      3.500 CR
+Bento     Raijin GT    5.300 CR
+Raul      Tatu Baja    3.800 CR
+
+Se você usava a versão 4.4 no mesmo endereço e navegador, o jogo aproveita saldo, medalhas, peças, pinturas e progresso da Copa. Os modelos que antes eram de uso livre passam a exigir compra. Medalhas já conquistadas liberam os respectivos modelos para compra. Os dados ficam no armazenamento local desse navegador e endereço. Trocar de navegador, abrir um arquivo local com outro nome ou limpar os dados pode separar ou apagar o progresso.
+
+BOX 27
+
+Carreira abre seis capítulos. Escolha Jogar solo para ler as cenas e pilotar. Avançar passa para a fala seguinte. Pular cena leva à prova ou ao fim do diálogo. O bônus de cada capítulo é pago uma só vez. Você pode repetir capítulos e reler as cenas. O arquivo Roteiro-Box-27.txt inclui o desfecho.
+
+Para jogar com amigos, todos precisam da mesma versão, conexão à internet e um carro comprado em seu próprio navegador. Use de preferência a mesma página HTTPS. Entre em Carreira e toque em Iniciar em grupo. Uma pessoa cria a sala. As demais entram com o código de seis caracteres. A sala aceita de dois a quatro participantes. O anfitrião escolhe entre as etapas disponíveis para todos, incluindo a Copa Aurion e os desafios. Escolham os carros e toquem em Pronto. O anfitrião toca em Largar. Avancem ou pulem a cena para começar.
+
+Nas provas comuns, cada pessoa pilota seu carro. Quando uma cumpre a missão, todo o grupo conectado passa. Os bônus de primeira conclusão são individuais. Aguarde os outros na sala após a cena. O anfitrião deve manter a página aberta.
+
+Em Le Mans são dois carros da Aurion. Os dois primeiros pilotos escolhem os carros A e B. A terceira e a quarta pessoas são reservas de A e B, respectivamente. Um titular pode selecionar Entregar volante no box. O cansaço só vale com pelo menos três integrantes. Na final da história, um dos carros com jogador precisa fazer uma parada e terminar no pódio. São oito voltas e 800 CR por pessoa, além do bônus de 2.000 CR na primeira conclusão. O Endurance avulso mantém os três tamanhos de prova.
+
+DIREÇÃO
+
+No celular, o analógico só vira para os lados. Acelere e freie nos pedais. No teclado, use WASD ou as setas. A ajuda na direção começa desligada e é opcional. Não há frenagem automática nas curvas para o piloto humano. No Endurance a direção é de arcade, relativa ao traçado. Se não fizer a curva, o carro vai para a parte externa. A velocidade indicada no topo é uma sugestão.
+
+Segure Shift ou o raio enquanto acelera para usar o nitro. Controle a temperatura. Para derrapar, vire e use Espaço ou o botão de drift. Corrija a direção e solte o botão na saída. Esc abre a pausa. No treino e na prova solo, K pula a abertura.
+
+Os bots usam linhas de defesa diferentes. Quando ficam muito atrás de um jogador, podem ganhar ritmo aos poucos. Perto do jogador, esse bônus desaparece. Em corridas sem armas, eles tentam evitar batidas. Ainda pode haver contato ao disputar posição.
+
+OFICINA
+
+Pinturas — escolha o desenho e a cor. Arraste o carro para girar e confirme em Aplicar neste carro. Há quatro desenhos além da pintura original.
+
+Loja — em Componente, escolha Nitro. Reserva privilegia a duração, Pulso a força, Ciclo a recarga e Aurora combina os três efeitos. Os percentuais são relativos ao conjunto de fábrica. Compre e depois instale. O nitro também pode vir nas caixas.
+
+Arsenal — a equipe começa com Pulso, Vespa e Cometa. Para trocar, toque em uma vaga, depois na arma e confirme. Equipar uma arma já colocada em outra vaga inverte a ordem. Os CR são créditos do jogo.
+
+CARREIRA
+
+A Copa Aurion tem quatro etapas em sequência. Ganhe os bônus de cada objetivo uma vez. Os desafios dos Reis também liberam a compra de seus carros. Treinos de carona e treinos grátis de Endurance não pagam prêmios.
+
+COMBATE
+
+Armas disponíveis nos modos Destruição, Vale-tudo e Corrida de rua. Toque em uma das três vagas ou use 1, 2 e 3. F atira, B solta uma mina e E repara o carro. Na posição de artilheiro, arraste ou use as setas para mirar, toque no indicador de direção ou pressione R para centralizar. A mira pisca quando a equipe acerta um carro. Solte o disparo para recuperar munição. Cada veículo leva pelo menos 36 tiros e compartilha a reserva com sua equipe.
+
+Perto de um adversário, use Salto ou Q com um carro de dois lugares ou mais. A menos de 9,5 m, você pode saltar para o carro dele e atingir outros carros de lá por até oito segundos. O piloto do outro carro mantém o controle. Se você era o piloto, um bot conduz seu carro durante esse tempo. Use Q ou Voltar para retornar antes. O salto fica em recarga por 16 segundos a partir da saída.
+
+ENDURANCE
+
+Formato         Voltas    Inscrição      1º lugar      2º lugar      3º lugar
+Treino               3       Grátis          0 CR          0 CR          0 CR
+Curta                8       800 CR      8.000 CR      4.000 CR      1.600 CR
+Média               12     1.200 CR     12.000 CR      6.000 CR      2.400 CR
+Endurance           20     2.000 CR     20.000 CR     10.000 CR      4.000 CR
+
+A inscrição é cobrada na largada. O prêmio bruto é individual, de acordo com a posição do carro. Do 4º ao 8º não há prêmio. No radar, a seta verde é você, o ponto azul é o parceiro, o branco indica o box e os pontos laranja são os rivais.
+
+Programe o box antes da entrada à direita, 154 m antes da linha. Box ou P abre a lista e o carro passa a se guiar sozinho por até 4,5 segundos. Toque ou pressione 1 para fazer tudo, 2 para pneus ou 3 para gasolina. Se o tempo acabar ou a entrada chegar antes da decisão, o jogo reserva o serviço completo. Para cancelar, abra a lista e escolha Cancelar parada. As opções parciais são mais rápidas. A completa também recupera motor, nitro e carroceria. Uma pane, um pneu estourado ou a falta de combustível pode forçar uma parada.
+
+O consumo por volta é mais alto nas provas curtas. Derrapagens, zebras e batidas aceleram o desgaste. Quando a barra de pneus chega a zero, o pneu estoura. O carro perde desempenho, mas consegue chegar ao box.
+
+Revezar ou T troca o piloto virtual durante a parada. Você segue dirigindo. Se houver um reserva humano, Entregar volante permite passar o controle a ele. O cansaço só existe quando a equipe tem três ou quatro jogadores humanos. Bots não contam. Se o número cair para um ou dois, o cansaço dos dois carros zera.
+
+JOGAR EM GRUPO E SALVAR
+
+Abra a mesma versão hospedada em HTTPS com internet em todos os dispositivos. As salas usam PeerJS. O Endurance admite quatro equipes com dois carros e até quatro pessoas por equipe. O piloto titular escolhe o veículo. A pausa online não interrompe a prova. A versão 4.4 usa salas separadas da 4.3.
+
+O modo solo roda sem internet. Em provas pagas solo, use Pausa e Salvar e sair. Retome por Endurance no mesmo navegador. Há espaço para uma prova solo em andamento. Abandonar a prova perde a inscrição. Os dados são locais. Mantenha o mesmo endereço e perfil do navegador para aproveitar seu saldo, peças, medalhas e provas salvas da 4.3. Arquivos abertos de caminhos diferentes podem usar armazenamentos separados. Os placares do Endurance 4.4 começam separados por causa das novas distâncias.
+
