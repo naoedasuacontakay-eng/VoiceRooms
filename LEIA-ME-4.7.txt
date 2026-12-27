@@ -1,0 +1,33 @@
+IMPACTO 4.7  /  VOICEROOMS
+
+COMECE PELA CABINE
+
+Abra arena.html e toque em Modo de jogo. Os treinos de artilheiro e invasão já incluem um piloto automático, um passageiro e um carro de quatro lugares. É possível testar sem comprar um carro. Os dois veículos de treino ficam com pelo menos 30% de integridade para dar tempo de experimentar. Esses treinos não rendem créditos, XP ou recordes.
+
+ARTILHEIRO
+
+Arraste a tela ou use as setas para olhar. Toque no indicador da mira ou pressione R para centralizar. A câmera gira livremente. O jogo bloqueia disparos externos contra a cabine, os pilares, o teto ou os vidros dos outros bancos.
+
+• Frente direita — para-brisa e janela direita.
+• Trás esquerda — vidro traseiro e janela esquerda.
+• Trás direita — vidro traseiro e janela direita.
+
+Mudar de visão ou V abre a seleção de bancos. Toque num lugar livre para sentar. Num lugar ocupado, o colega recebe um pedido e pode aceitar ou recusar. Sem resposta por 7 segundos, os dois permanecem no lugar. Um bot aceita automaticamente. O banco do piloto é reservado.
+
+INVASÃO
+
+Em um modo com armas, aproxime-se a menos de 9,5 metros de um carro rival disponível. Toque em Salto ou aperte Q. Há 14 segundos para agir dentro do outro carro. Voltar ou Q encerra a invasão antes da disputa.
+
+• Escolha o piloto ou um passageiro e use Atirar, o botão de tiro ou F. Cada pessoa tem sua própria vida. A equipe compartilha a munição.
+• Disputar volante ativa o piloto automático por 10 segundos. Toque repetidamente em Empurrar ou pressione Espaço várias vezes. Um passageiro pode tocar em Ajudar o piloto e empurrar junto. O passageiro bot intervém depois de 3 segundos.
+• Se o invasor superar a defesa, o piloto é ejetado. Empate favorece a defesa. O invasor retorna ao próprio carro depois da disputa. Quem foi ejetado fica fora por 5 segundos. O piloto automático cobre a ausência do motorista.
+
+OFICINA E ARMAS
+
+Em Oficina > Arsenal, compre a armadura pessoal. Os três níveis custam 120, 350 e 800 CR e reduzem o dano de tiros na cabine em 18%, 32% e 45%. A compra fica salva no navegador. As melhorias de radiador diminuem o aquecimento com nitro e aceleram a refrigeração.
+
+Use 1, 2 e 3 para trocar de arma. B solta uma mina. Especiais ou G abre a seleção de granadas de impacto, pulso elétrico e desaceleração. Toque na opção para lançar. A equipe começa com três granadas e pode repor nos suprimentos e no pit stop. A bazuca permite um disparo por carro a cada 45 segundos. O artilheiro precisa mirar por um vidro permitido.
+
+SITE
+
+Extraia o ZIP e mantenha index.html, arena.html, sw.js e os arquivos do site juntos na raiz da publicação. A versão da sala mudou. Para jogar em grupo, todos devem abrir a 4.7. O modo online usa internet e PeerJS. O progresso anterior permanece no mesmo navegador e endereço do site. O HTML avulso pode usar outro armazenamento local.
