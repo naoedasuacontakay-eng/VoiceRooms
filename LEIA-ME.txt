@@ -1,0 +1,33 @@
+GNÔNIMOS — CAOS NA CASA / versão 1.0
+====================================
+Protótipo original, 2D com câmera próxima ao personagem. Sem instalação.
+O objetivo é completar 100% de bagunça antes de cinco minutos.
+
+PC: WASD ou setas para andar; Shift para correr; E para interagir; Espaço
+para usar o item. No celular: direcional e três botões na tela.
+Objetos interativos, blocos, brinquedos e carrinho estão espalhados pelos
+seis cômodos. O Sr. Bigodes patrulha e só reage ao que vê ou ouve.
+Quando ele captura um gnomo, esse jogador é expulso e espera 31 segundos
+ou é libertado por outra pessoa que empilha 3 blocos e abre a porta.
+Brinquedos podem deixar o Sr. Bigodes tonto por alguns segundos.
+A partir de 60% de caos, dois gnomos diferentes podem ativar os brinquedos
+mágicos de confete: final fictício de desenho animado.
+
+COMO JOGAR
+1. Abra o HTML no navegador de um PC para jogar sozinho com dois bots.
+2. Para jogar online, publique index.html (ou o HTML avulso) num endereço
+   HTTPS, por exemplo no seu repositório GitHub Pages. Todos devem abrir
+   o mesmo endereço. O jogo precisa carregar PeerJS do CDN e conectar-se
+   ao serviço de sinalização público. Nenhuma conta é criada pelo jogo.
+3. Uma pessoa seleciona Criar sala, compartilha o código e espera os outros
+   entrarem. Até seis jogadores. O anfitrião inicia e mantém a aba aberta.
+4. Clique no microfone dentro da partida e conceda permissão. A voz é
+   enviada por WebRTC diretamente entre os participantes; o volume diminui
+   com a distância. A aplicação não grava as conversas.
+5. Se não conseguirem conectar, testem outra rede: alguns roteadores/firewalls
+   bloqueiam as conexões WebRTC e esta versão não inclui um TURN próprio.
+
+VALIDAÇÃO: sintaxe JS validada e testes de lógica de jogo realizados,
+incluindo bagunça, blocos, resgate, carrinho, defesa, captura, visão e
+final cooperativo. Visual no navegador e voz/multiplayer reais ainda
+precisam ser testados em dois aparelhos. Não há arquivos de música.
