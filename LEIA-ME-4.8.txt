@@ -1,0 +1,50 @@
+IMPACTO 4.8    /    VOICEROOMS
+Nova Aurora e ranking global
+
+PARA COMEÇAR
+
+Extraia o ZIP. Abra arena.html para jogar Impacto ou index.html para acessar o VoiceRooms. Para comparar resultados entre jogadores, abra o jogo pelo servidor incluído. O placar desta versão não foi publicado.
+
+ENTRE EM NOVA AURORA
+
+1. Abra Modo de jogo e escolha Entrar em mundo aberto.
+2. Selecione seu carro ou um dos empréstimos gratuitos. Toque em Jogar.
+3. Toque em Mapa. Em Corridas, Armas ou Oficinas, selecione o destino e escolha Traçar rota ou Viagem rápida.
+4. Para entrar numa loja, freie, toque em Sair do carro e ande até a porta. Toque em Entrar na loja. Lá dentro, abra o arsenal ou personalize o carro. Ao sair, volte ao carro pelo botão ou toque em Mapa > Carro.
+5. Para disputar uma prova, leve o carro ao ponto de largada e toque em Iniciar corrida. Passe pelos arcos na ordem. A posição na chegada define seu prêmio em créditos.
+
+O mundo aberto é solo, com trânsito e três rivais controlados pelo jogo em cada prova. As corridas urbanas são independentes de Endurance e Drift Japão. Os modos de equipe e de invasão continuam no menu principal. As instruções da cabine estão em LEIA-ME-4.7.txt.
+
+NO MAPA
+
+Centro         Giro Central        1.440 m     Box 27 e Arsenal Central
+Mirante        Alto do Mirante     2.400 m     Oficina Horizonte
+Porto Sul      Rota das Docas      2.160 m     Arsenal do Porto
+Jardins        Curvas do Parque    2.160 m     Oficina Jardim
+Ilha do Sol    Duas Pontes         2.160 m     Arsenal da Ilha
+
+As três oficinas oferecem pinturas e adesivos. Instale peças nos carros que já comprou. Os três arsenais vendem armas e armadura. Os créditos e as compras usam o mesmo perfil local dos outros modos.
+
+CONTROLES
+
+Celular      Use o direcional e os pedais. A pé, arraste a tela para olhar e mova o direcional para andar.
+Teclado      WASD ou setas para mover, Espaço para drift, Shift para nitro ou corrida a pé.
+Atalhos      M abre o mapa. E e F acionam o primeiro e o segundo botão. Esc abre a pausa.
+Retorno      Para se reposicionar, pause e escolha Voltar ao Box 27. Sair para a garagem encerra a exploração.
+
+PLACARES
+
+Abra Modo de jogo > Ranking global e selecione uma prova ou área. Também é possível consultar o ranking no mapa, na pausa da cidade e depois de uma prova.
+
+• Cada corrida urbana tem seu próprio recorde de tempo. Vence o menor tempo.
+• Cada bairro tem um placar da melhor sequência de drift. Faça uma curva com velocidade e mantenha o drift. Sair da área, bater forte ou parar de derrapar por mais de um segundo encerra a sequência. Valem sequências de pelo menos 10 pontos.
+• Circuito e Rali usam o menor tempo da prova completa. Corrida de rua exige também despistar a polícia. Endurance separa Le Mans e Interlagos por 8, 12 e 20 voltas.
+• Vale-tudo, Estilo e Drift Japão usam pontos. Destruição considera o dano causado e mais 250 pontos por eliminação.
+
+PARA USAR O SERVIDOR
+
+Com Python 3.9 ou superior instalado, abra servidor-ranking/Iniciar.bat no Windows. Nos demais sistemas, use o terminal na pasta extraída e execute python3 servidor-ranking/servidor.py. Mantenha a janela aberta e acesse http://127.0.0.1:8080/arena.html no computador.
+
+No ranking, escolha um apelido público e toque em Participar para enviar seus recordes. Pausar envios interrompe as próximas atualizações. Para compartilhar o placar, todos precisam jogar conectados ao mesmo servidor.
+
+O HTML aberto sozinho guarda recordes no navegador, se o armazenamento estiver habilitado. Arquivo local, servidor local e site hospedado podem usar perfis separados. Consulte servidor-ranking/LEIA-ME.txt para jogar na mesma rede ou configurar um servidor futuro.
