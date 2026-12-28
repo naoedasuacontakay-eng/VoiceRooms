@@ -1,0 +1,5 @@
+Nova Aurora 5.0 beta
+Voz opcional em HTTPS ou localhost com permissão de microfone. Volume máximo até 10 m, silêncio a 60 m e nas lojas. Controles na pausa. Sala privada por código disponível.
+Modo de jogo > Entrar em mundo aberto > Jogar. Escolha uma das cidades públicas detectadas, crie uma pública ou jogue solo. Até oito salas públicas por vez, com oito pilotos cada. A cidade existe enquanto o anfitrião estiver conectado. Requer internet e PeerJS para o online.
+Corridas > escolha a prova > Ir solo ou marque até sete pilotos da cidade e toque em Iniciar party. O convidado toca em Convite · Corridas e escolhe Aceitar convite ou Recusar. Sem aceite, permanece na cidade. Prazo de 20 segundos, ajustado para 5 com oito confirmados. Mínimo de dois jogadores na party. No modo solo entre em uma cidade pública para convidar. O círculo na rua abre uma fila pública independente.
+Versão experimental. Sem colisão entre pilotos. O anfitrião ordena os avisos de chegada. Lojas e tráfego locais. Ranking opcional conforme LEIA-ME-4.8.txt.

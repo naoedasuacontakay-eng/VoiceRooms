@@ -1,0 +1,2 @@
+Nova Aurora online (beta)
+Abra Modo de jogo > Entrar em mundo aberto > Criar sala online. Compartilhe o código. Seus amigos escolhem Entrar com código. Mantenha a aba do anfitrião aberta. Requer internet e conexão PeerJS. No círculo da mesma prova, toque em Juntar-se à corrida. Mínimo de dois pilotos. Fila de 20 s, ajustada para 5 s ao atingir oito. Sair da fila cancela sua entrada. A ordem é definida pela chegada dos avisos ao anfitrião. Carros remotos sem colisão, trânsito e lojas locais. Para o ranking consulte LEIA-ME-4.8.txt.
