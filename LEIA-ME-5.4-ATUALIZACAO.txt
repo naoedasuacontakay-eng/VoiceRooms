@@ -1,0 +1,33 @@
+VoiceRooms 5.4 — ATUALIZAÇÃO PARCIAL (Gnônimos 3D 2.0)
+====================================================
+Este pacote é uma atualização incremental da versão VoiceRooms 5.3.
+NÃO apague o repositório e NÃO substitua o site inteiro.
+
+Abra o ZIP e copie SOMENTE estes três arquivos para a raiz do repositório:
+  index.html      (menu original com um novo jogo)
+  sw.js           (cache PWA atualizado)
+  gnonimos.html   (novo jogo 3D)
+
+Mantenha todos os outros arquivos que já existem. Em GitHub Pages, confirme
+o commit. Atualize a página depois de publicar e, se necessário, feche e
+reabra o PWA para atualizar o cache. Impacto 5.3, Castle Breachers, servidor
+de ranking, chamadas, contas e demais arquivos não foram modificados.
+
+GNÔNIMOS 3D
+- Casa com 12 cômodos em 2 andares, escada animada; pressione E perto dela.
+- WASD/setas: andar. Shift: correr. E: interagir. Espaço: usar brinquedo.
+- V alterna distância da câmera. Celular: direcional e botões.
+- O Sr. Bigodes patrulha os dois andares; só reage à visão e ao barulho próximo.
+- Carrinho dirigível no térreo, blocos de resgate e final cooperativo de confete.
+- Solo com dois bots ou salas para até seis humanos. Cada jogador abre
+  gnonimos.html no mesmo endereço HTTPS e entra com o código da sala.
+- A voz por proximidade usa a conexão WebRTC do jogo, separada da sala de
+  voz normal do VoiceRooms. Clique no microfone e autorize. O volume diminui
+  com distância e é silenciado entre pisos.
+- Multiplayer online usa o serviço público PeerJS; certas redes podem exigir
+  TURN (não incluído). Ainda precisa de teste real em dois dispositivos.
+
+Validação: simulação de regras e escadas, geração de malhas e renderização
+OpenGL ES dos dois níveis e escada em teste gráfico externo, integridade
+do ZIP e comparação dos arquivos preservados. Não testado em navegador
+real ou multiplayer real neste ambiente.

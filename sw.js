@@ -1,11 +1,11 @@
 'use strict';
-const CACHE='voicerooms-pwa-500', root=new URL('./',self.location.href);
+const CACHE='voicerooms-pwa-540', root=new URL('./',self.location.href);
 const local=p=>new URL(p,root).href;
-const offline=['arena.html','castle.html','offline.html','tutorial-pwa.html','pwa.css','vr-icon-180.png','vr-icon-192.png','vr-icon-512.png'];
+const offline=['arena.html','castle.html','gnonimos.html','offline.html','tutorial-pwa.html','pwa.css','vr-icon-180.png','vr-icon-192.png','vr-icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(offline.map(local))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('voicerooms-pwa-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 // Network first. Never cache accounts, messages, room URLs or API requests.
-self.addEventListener('fetch',event=>{const r=event.request,u=new URL(r.url);if(r.method!=='GET'||u.origin!==root.origin||!u.pathname.startsWith(root.pathname))return;if(r.mode==='navigate'&&['arena.html','castle.html'].some(page=>local(page)===u.href)){
+self.addEventListener('fetch',event=>{const r=event.request,u=new URL(r.url);if(r.method!=='GET'||u.origin!==root.origin||!u.pathname.startsWith(root.pathname))return;if(r.mode==='navigate'&&['arena.html','castle.html','gnonimos.html'].some(page=>local(page)===u.href)){
  event.respondWith(fetch(r).catch(async()=>await caches.match(r)||await caches.match(local('offline.html'))));return;
 }if(r.mode==='navigate'){event.respondWith(fetch(r).catch(async()=>u.pathname===new URL('tutorial-pwa.html',root).pathname?(await caches.match(local('tutorial-pwa.html'))||await caches.match(local('offline.html'))):await caches.match(local('offline.html'))));return;}if(offline.some(p=>u.href===local(p)))event.respondWith(fetch(r).catch(()=>caches.match(r)));});
 self.addEventListener('push',event=>{let data={};try{data=event.data?.json()||{};}catch{}const types={message:'Nova mensagem',invite:'Novo convite para conversar',call:'Convite para uma chamada'};const title=types[data.kind]||'VoiceRooms';const body=data.kind==='call'?'Abra as mensagens para ver o convite.':'Abra o VoiceRooms para conferir.';event.waitUntil((async()=>{await self.registration.showNotification(title,{body,icon:local('vr-icon-192.png'),badge:local('vr-icon-192.png'),data:{target:'mensagens.html'},tag:'vr-'+(typeof data.id==='string'?data.id.slice(0,64):'aviso')});try{await self.navigator.setAppBadge?.();}catch{}})());});
